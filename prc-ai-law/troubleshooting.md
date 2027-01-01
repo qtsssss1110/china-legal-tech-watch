@@ -290,6 +290,37 @@ The State shall guide the optimisation of the nationwide layout of computing res
 
 参照[《科学技术进步法》第九十九条英译](https://en.npc.gov.cn.cdurl.cn/2021-12/24/c_924633_3.htm)，在共同目的的不定式前加逗号。该条为两项措施、一个目的，本条为三项措施、两个目的。逗号提示 to enhance 和 to advance 共同修饰前三项，不能完全排除就近理解。
 
+### 第十三条复核结论 · 保留现行译文
+
+方案 2、7、8 均将④⑤理解为前三项的共同目的，分歧仅在前三项内部。确认沿用方案 2 的句法。三个谓语共同受 shall 支配，明确国家承担各项行动。语义上，their 回指 computing resources，layout 的复现使②自然地细化①（方案 8）。若广义理解布局，③也可能是①的具体措施（方案 7），但建设运营的参与主体未必属于布局本身。三种读法的支持程度不同。
+
+复核时比较了 advancing … and supporting and guiding … 及删去第三项前的序列逗号两种做法。分词会使②③都更像附属于①的行动，删逗号也无法可靠标示层级。保留原标点，不补 by 或 including，避免把一种可能的总分关系写成唯一读法。共同目的前的逗号另有作用，按上文保留。
+
+## C2-S1-A14-P1
+
+**2026-12-31 · [第十四条 / Article 14](2026-12-31/confirmed/C2-S1-A14-P1.md) · 初评待确认，正文未改**
+
+国家建立健全适应人工智能发展的数据产权、流通交易、收益分配与安全治理制度，支持建设高质量数据集，推动数据依法安全有序流通。
+
+### A · 三项并列 / Current text
+
+The State shall establish and improve systems for data property rights, data circulation and trading, revenue distribution and data security governance that meet the needs of artificial intelligence development. It shall support the development of high-quality datasets and advance the safe and orderly circulation of data in accordance with the law.
+
+| 读法 | 初评 | 依据与疑点 |
+|---|---|---|
+| A 三项并列 | 非常合理，首选 | 制度建设、数据集建设支持和流通各有对象。①与③在「流通」上呼应，仍可在语义上读出联系。 |
+| B ①②共同以③为目的 | 合理 | 制度与数据集可以共同支持流通。但高质量数据集也可用于内部训练或评测，条文没有把建设支持明确系于流通。 |
+| C ①以②③为两项目的 | 尚可 | 制度可以为两者提供条件，但「支持建设」本身更像国家采取的另一项行动。 |
+| D ①以③为目的，②独立 | 合理 | 「流通交易」「安全治理」与「依法安全有序流通」呼应。若明确这一层级，须跨过②，可能改变原文重心。 |
+| E ①总领②③ | 不太合理 | 支持建设数据集可以是具体项目，未必属于建立健全制度的内容。 |
+| F ①独立，②以③为目的 | 尚可 | 数据集建设可便利流通，但仅凭相邻难以排除①与③的直接联系。 |
+
+### B · 两项措施共享目的 / Alternative
+
+The State shall establish and improve systems for data property rights, data circulation and trading, revenue distribution and data security governance that meet the needs of artificial intelligence development and support the development of high-quality datasets, to advance the safe and orderly circulation of data in accordance with the law.
+
+“A” preserves the link between the first and third actions without assigning the third as the exclusive purpose of either preceding action.
+
 ## C2-S1-A15-P1
 
 **2026-12-31 · [第十五条](2026-12-31/confirmed/C2-S1-A15-P1.md) · 已确认 B 修订稿 / Revised B adopted**
