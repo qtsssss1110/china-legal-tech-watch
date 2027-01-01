@@ -135,3 +135,20 @@ The State shall guide the optimisation of the nationwide layout of computing res
 A 将四项都读作基础设施。B 保留原文的「水资源」和「网络」作为独立对象，容许考虑水资源禀赋及供应条件。原文没有逐项重复「基础设施」，也未明示仅指数据基础设施。定稿采用 B，未把它视为唯一可能的解释。
 
 Reading A makes infrastructure the head of all four terms. B leaves water resources and networks as independent objects. It preserves the possibility that water availability itself matters to the siting of computing resources. This is an editorial choice about scope.
+## C2-S1-A15-P1
+
+**2026-12-31 · 第十五条 · 待审 / Open**
+
+国家支持完善场景资源开放、配置与管理规则，培育和开放人工智能应用场景。
+
+### A · 并列 / Parallel actions
+
+The State shall support the improvement of rules governing access to, allocation of and management of scenario resources. It shall cultivate and open up application scenarios for artificial intelligence.
+
+### B · 目的 / Purpose
+
+The State shall support the improvement of rules governing access to, allocation of and management of scenario resources to cultivate and open up application scenarios for artificial intelligence.
+
+A 将培育和开放作为国家可独立采取的行动。B 将其作为完善规则的目的。原文未明示目的关系。两种读法都把「支持」限定于完善规则，第二种将后半句置于目的从句。
+
+The State can open up application scenarios directly. Reading B instead presents that action as the aim of improving the rules.
