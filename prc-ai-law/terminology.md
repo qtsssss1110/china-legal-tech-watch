@@ -79,10 +79,13 @@
 | 14 | 收益分配 | revenue distribution | 已确认。另见 income distribution | [数字中国建设峰会英文网](https://www.szzg.gov.cn/2026/english/dn/202603/t20260325_5300486.htm) |
 | 14 | 高质量数据集 | high-quality datasets | 已确认，AI 领域 | [国新网](https://english.scio.gov.cn/pressroom/2026-03/25/content_118400894.html) |
 | 14 | 数据依法安全有序流通 | the safe and orderly circulation of data in accordance with the law | 已确认，发布会用 flow of data，沿用本条 circulation | [海南自贸港国新办发布会](https://english.scio.gov.cn/m/pressroom/2020-06/12/content_76154666_2.htm) |
-| 15 | 场景资源 | scenario resources | 待审，地方政府英文报道有 public scenario resources | [西安市政府](https://en.xa.gov.cn/MediaCenter/News/2083130079638556674.html) |
-| 15 | 场景资源开放、配置与管理 | access to, allocation of and management of scenario resources | 待审。开放指提供使用机会，配置沿用第十二条。完整搭配为拟译 | [国办意见](https://www.cac.gov.cn/2025-11/07/c_1764240733658111.htm) |
-| 15 | 培育和开放人工智能应用场景 | cultivate and open up application scenarios for artificial intelligence | 待审。报道用 scenario cultivation and openness，动词为拟译 | [同一政策英文报道](https://english.www.gov.cn/policies/latestreleases/202511/08/content_WS690e9c3ec6d00ca5f9a076bc.html) |
-| 16 | 人才评价 | talent evaluation | 待审，地方性法规英译 | [深圳经济特区人才工作条例第36条](https://sf.sz.gov.cn/fggzywyb/content/post_8387399.html) |
-| 16 | 人才结构转型升级 | transformation and upgrading of the talent structure | 待审。国新办仅支持 talent structure，完整短语见学术用例 | [国新办](https://english.scio.gov.cn/m/pressroom/node_9007438.htm) · [教育研究论文](https://en.front-sci.com/index.php/rerr/article/download/2695/2956#page=1) |
-| 16 | 激发人才创新活力 | stimulate the creative potential of talent | 待审。十四五规划纲要第六章同题，标题用 Stimulating | [中文](https://www.miit.gov.cn/xwdt/szyw/art/2021/art_86371f315d484a36811c5c94298912fa.html) · [国家发改委英文](https://en.ndrc.gov.cn/policies/202204/P020220426647640962046.pdf#page=1) |
-| 16 | 激发人才创新活力 | unleash the innovative vitality of talent | 备选。2026年镇江科创大会同一讲话，省政府报道 | [中文](https://jszwb.jiangsu.gov.cn/art/2026/8/9/art_71797_11814174.html) · [英文](https://en.jiangsu.gov.cn/art/2026/8/12/art_54122_11816323.html) |
+| 15 | 场景资源 | scenario resources | 地方政府英文报道有 public scenario resources | [西安市政府](https://en.xa.gov.cn/MediaCenter/News/2083130079638556674.html) |
+| 15 | 场景资源开放、配置与管理 | the opening up, allocation and management of scenario resources | 已确认，两处开放均用 open up | [国办意见](https://www.cac.gov.cn/2025-11/07/c_1764240733658111.htm) |
+| 15 | 培育和开放人工智能应用场景 | cultivate and open up application scenarios for artificial intelligence | 已确认。报道用 scenario cultivation and openness | [同一政策英文报道](https://english.www.gov.cn/policies/latestreleases/202511/08/content_WS690e9c3ec6d00ca5f9a076bc.html) |
+| 16 | 人才评价 | talent evaluation | 已确认，地方性法规英译 | [深圳经济特区人才工作条例第36条](https://sf.sz.gov.cn/fggzywyb/content/post_8387399.html) |
+| 16 | 人才结构转型升级 | transformation and upgrading of the talent structure | 已确认。国新办仅支持 talent structure，完整短语见学术用例 | [国新办](https://english.scio.gov.cn/m/pressroom/node_9007438.htm) · [教育研究论文](https://en.front-sci.com/index.php/rerr/article/download/2695/2956#page=1) |
+| 16 | 激发人才创新活力 | stimulate the creative potential of talent | 备选。十四五规划纲要第六章同题，标题用 Stimulating | [中文](https://www.miit.gov.cn/xwdt/szyw/art/2021/art_86371f315d484a36811c5c94298912fa.html) · [国家发改委英文](https://en.ndrc.gov.cn/policies/202204/P020220426647640962046.pdf#page=1) |
+| 16 | 激发人才创新活力 | unleash the innovative vitality of talent | 已确认。2026年镇江科创大会同一讲话，省政府报道 | [中文](https://jszwb.jiangsu.gov.cn/art/2026/8/9/art_71797_11814174.html) · [英文](https://en.jiangsu.gov.cn/art/2026/8/12/art_54122_11816323.html) |
+| 17 | 多层次资本市场 | multilevel capital market | 待审，十九大报告金融体制改革段 | [双语报告](https://wsb.wuhu.gov.cn/ztzl/fyyd/7836086.html) |
+| 17 | 社会资本 | non-governmental capital | 待审，同一决定的投资语境。social capital 亦见地方报道 | [国务院决定](https://fgw.gz.gov.cn/ztzl/gzsfzggwzdlyxxgkzl/content/post_2339963.html) · [发改委英译](https://en.ndrc.gov.cn/policies/202105/t20210527_1281397.html) · [上海英文报道](https://english.shanghai.gov.cn/en-BusinessEnvironmentJiading/20260903/1268f600721447e9b19917904e4050cc.html) |
+| 17 | 全生命周期融资需求 | financing needs … throughout its life cycle | 待审，参照科技企业融资用例，保留第七条 life cycle | [商务部网站](https://chinaipr.mofcom.gov.cn/article/regionalnews/202512/1994373.html) |
