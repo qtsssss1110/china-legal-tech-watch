@@ -161,7 +161,7 @@ An actor reads naturally with “respect” and “ensure”. We chose B to pres
 
 The State shall support efforts to disseminate knowledge about artificial intelligence and make it accessible to the public, as well as efforts to raise public awareness of and provide education on the rule of law. It shall enhance artificial intelligence literacy throughout society and advance the joint participation of relevant departments, industry organisations, research institutions, enterprises, public institutions, individuals and others in the development and governance of artificial intelligence.
 
-### B · 同时限定两项 / Shared modifier
+### B · 同时限定两项 / Shared modifier（修饰范围沿用，句法见方案 3）
 
 The State shall support the dissemination and popularisation of knowledge about artificial intelligence and the promotion of public understanding of the rule of law in the field of artificial intelligence. It shall enhance artificial intelligence literacy throughout society and advance the joint participation of relevant departments, industry organisations, research institutions, enterprises, public institutions, individuals and others in the development and governance of artificial intelligence.
 
@@ -169,13 +169,13 @@ The State shall support the dissemination and popularisation of knowledge about 
 
 Both readings coordinate two activities. B makes the shared subject matter explicit because the rest of the provision concerns AI literacy and participation in AI governance. The white paper supports the English construction only.
 
-### 第十条逻辑关系复审 · 方案 3 评级最高，译文待确认
+### 第十条逻辑关系复审 · 已确认方案 3
 
 沿用两项宣传教育共用「人工智能」这一限定的 B 精简版。以下编号只讨论「支持」「提高」「推动」的关系。[现行正文](2026-12-31/confirmed/C1-A10-P1.md)
 
 | 读法 | 复评 | 理由与疑点 |
 |---|---|---|
-| 1 三项并列（现行） | 合理 | 三项各有明确的人工智能语境。提高素养还可通过其他方式实现。 |
+| 1 三项并列（旧译） | 合理 | 三项各有明确的人工智能语境。提高素养还可通过其他方式实现。 |
 | 2 支持宣传教育以提高素养，另行推动共同参与 | 尚可 | 宣传普及与素养直接相连。「推动」引入明确的参与者清单，转向发展和治理，但列举主体本身不足以划定独立任务。 |
 | 3 提高素养和推动参与都是宣传教育的目的 | 非常合理 | 两项可同为宣传教育的目标。推动多方参与还可借助其他措施，不影响其作为宣传教育目的之一。 |
 | 4 通过教育提高素养，进而推动参与 | 合理 | 对个人较自然，但把组织参与也系于全社会素养，推断较多。 |
@@ -186,7 +186,7 @@ Both readings coordinate two activities. B makes the shared subject matter expli
 
 The State shall support the dissemination and popularisation of knowledge about artificial intelligence and the promotion of public understanding of the rule of law in the field of artificial intelligence to enhance artificial intelligence literacy throughout society. It shall advance the joint participation of relevant departments, industry organisations, research institutions, enterprises, public institutions, individuals and others in the development and governance of artificial intelligence.
 
-**方案 3 拟译 · 待确认**
+**方案 3 定稿 · Adopted**
 
 The State shall support the dissemination and popularisation of knowledge about artificial intelligence and the promotion of public understanding of the rule of law in the field of artificial intelligence to enhance artificial intelligence literacy throughout society and to advance the joint participation of relevant departments, industry organisations, research institutions, enterprises, public institutions, individuals and others in the development and governance of artificial intelligence.
 
@@ -207,6 +207,18 @@ The State shall, in accordance with major development strategies and the needs o
 「制定」与「引导和促进」可共用主语。定稿将后者理解为制定规划和政策措施的目的，末尾的领域限定语适用于三项并列内容。
 
 The infinitive identifies the purpose of the plans and policy measures. The final reference to artificial intelligence qualifies all three objects of “guide and promote”.
+
+### 第十一条逻辑关系复审 · 初评待确认，保留现行 B
+
+「根据重大发展战略和人工智能发展需要」交代依据。「引导和促进」共用三个宾语。复审聚焦它与「制定」的关系。
+
+| 读法 | 初评 | 依据与疑点 |
+|---|---|---|
+| A 两项并列任务 | 合理 | 国家可以独立引导和促进三方面的发展，后半句也明示了人工智能领域。 |
+| B 制定规划和政策措施的目的 | 非常合理，首选 | 「引导和促进」说明制定规划和政策措施要达到什么目标。to guide and promote 也能表达规划和措施的预期用途。 |
+| C 规划和政策措施的功能 | 非常合理 | 「规划和政策措施」可作「引导和促进」的语义主体。与 B 相容，无须另加 which shall。 |
+| D 通过制定规划和政策措施来引导和促进 | 合理 | 与 B 的手段和目标方向一致，但 by formulating 将引导和促进置于 shall 之下，改变了义务重心。 |
+| E 已产生的效果 | 不太合理 | 制定规划未必已产生促进效果，thereby 容易过度断言。 |
 
 ## C2-S1-A13-P1
 
