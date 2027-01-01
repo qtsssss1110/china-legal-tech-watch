@@ -298,13 +298,15 @@ The State shall guide the optimisation of the nationwide layout of computing res
 
 ## C2-S1-A14-P1
 
-**2026-12-31 · [第十四条 / Article 14](2026-12-31/confirmed/C2-S1-A14-P1.md) · 初评待确认，正文未改**
+**2026-12-31 · [第十四条 / Article 14](2026-12-31/confirmed/C2-S1-A14-P1.md) · 已确认 A，三项并列**
 
 国家建立健全适应人工智能发展的数据产权、流通交易、收益分配与安全治理制度，支持建设高质量数据集，推动数据依法安全有序流通。
 
 ### A · 三项并列 / Current text
 
-The State shall establish and improve systems for data property rights, data circulation and trading, revenue distribution and data security governance that meet the needs of artificial intelligence development. It shall support the development of high-quality datasets and advance the safe and orderly circulation of data in accordance with the law.
+The State shall establish and improve systems for data property rights, data circulation and trading, revenue distribution and data security governance that meet the needs of artificial intelligence development, support the development of high-quality datasets, and advance the safe and orderly circulation of data in accordance with the law.
+
+原译在第一项后断句。现用一个 shall 统领三项，避免把第二、三项单独分组。第一项与第三项仍有语义呼应。
 
 | 读法 | 初评 | 依据与疑点 |
 |---|---|---|
@@ -344,6 +346,17 @@ The State can open up application scenarios directly. Reading B instead presents
 The State shall support the improvement of rules governing the opening up, allocation and management of scenario resources to cultivate and open up application scenarios for artificial intelligence.
 
 旧稿将目的前置以避免就近修饰。现将 to cultivate and open up 后置，仍指国家支持完善规则这一整体行动的目的。opening up 与 open up 对应原文两处「开放」，定稿沿用第六条 application scenarios。
+
+### 第十五条逻辑关系复审 · 初评待确认，现行 B 不变
+
+| 读法 | 初评 | 依据与疑点 |
+|---|---|---|
+| A 国家支持完善规则，并直接培育和开放应用场景 | 合理 | 两组动词均可承接国家。如此读，「支持」只支配「完善」。 |
+| B 支持完善规则，目的是培育和开放应用场景 | 非常合理，首选 | 两处「开放」联系了资源管理与场景应用。规则可为培育、开放场景提供条件。 |
+| C 国家支持两类行动 | 尚可 | 「支持」也可能兼管「培育和开放」，但原文未重复「支持」或以「和」连接两组行动。 |
+| D 后半句说明规则的功能 | 合理 | 规则可以促进开放，但「培育」更像行动者追求的目标。现译 to 兼容预期用途。 |
+
+A 与 C 的区别在于国家是直接培育和开放场景，还是支持该项工作。B 不单独规定由谁实施后项。
 
 ## C2-S1-A16-P1
 
