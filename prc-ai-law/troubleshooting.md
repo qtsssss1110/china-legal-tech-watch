@@ -1,0 +1,23 @@
+# Troubleshooting
+
+当词语、句式或语法结构支持一种读法，而上下文、文义或条文目的更支持另一种读法时，逐条记录分歧。保留两种译文及各自依据，标明所涉草案版本、条款编号、取舍理由和确认状态。待定事项经审译确认后更新，后续草案另列记录。
+
+## C1-A5-P1
+
+**2026-12-31 · [第五条 / Article 5](2026-12-31/confirmed/C1-A5-P1.md) · 已确认 B / B adopted**
+
+国家建立人工智能协调机制，加强人工智能发展、治理、安全、国际合作等工作统筹和推进落实，强化部门协同。
+
+### A · 并列谓语 / Coordinated verbs
+
+The State shall establish a coordination mechanism for artificial intelligence, strengthen overall planning and implementation in areas including the development, governance and safety of artificial intelligence and international cooperation, and enhance interdepartmental collaboration.
+
+「建立」「加强」「强化」均可承接主语「国家」，原文没有「以」或「旨在」等目的标记。A 让 shall 同时支配三个动词，读者可能据此理解为三项独立职责。
+
+### B · 手段与目的 / Means and purposes
+
+The State shall establish a coordination mechanism for artificial intelligence to strengthen overall planning and implementation in areas including the development, governance and safety of artificial intelligence and international cooperation, and to enhance interdepartmental collaboration.
+
+「统筹和推进落实」与「部门协同」都能具体说明协调机制要解决什么问题。采用 B，以 to strengthen 和 to enhance 表达两项目的。原文未明示这一关系，故保留 A 供复核。
+
+**Editorial decision.** The three verbs share a subject and can be read in parallel. We chose B because the last two phrases describe what the coordination mechanism is intended to achieve. The two infinitives make that interpretation explicit where the Chinese leaves it open.
