@@ -158,3 +158,21 @@ The State can open up application scenarios directly. Reading B instead presents
 To cultivate and open up application scenarios for artificial intelligence, the State shall support the improvement of rules governing the opening up, allocation and management of scenario resources.
 
 目的短语前置，使其修饰国家支持完善规则这一整体行动。opening up 与 open up 对应原文两处「开放」，定稿沿用第六条 application scenarios。
+
+## C2-S1-A16-P1
+
+**2026-12-31 · [第十六条，第 9–10 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=3) · 采用目的关系，全文待确认 / Purpose reading selected, wording pending**
+
+国家推动建立与人工智能发展相适应的教育理论和实践体系，将人工智能知识、技能和素养纳入国民基础教育与职业培训体系，支持人工智能技能培训，完善人才评价标准，推动人才结构转型升级，激发人才创新活力。
+
+### A · 并列 / Parallel duties
+
+The State shall advance the establishment of a system of educational theory and practice that meets the needs of artificial intelligence development and incorporate knowledge, skills and literacy in artificial intelligence into the national system of basic education and vocational training. It shall support training in artificial intelligence skills, improve talent evaluation standards, advance the transformation and upgrading of the talent structure, and unleash the innovative vitality of talent.
+
+### B · 体系的五项目的 / Five purposes
+
+The State shall advance the establishment of a system of educational theory and practice that meets the needs of artificial intelligence development. The purposes of this system are to incorporate knowledge, skills and literacy in artificial intelligence into the national system of basic education and vocational training, to support training in artificial intelligence skills, to improve talent evaluation standards, to advance the transformation and upgrading of the talent structure, and to unleash the innovative vitality of talent.
+
+各谓语可以共用「国家」作主语。按审译选择，从「将……纳入」起的五项说明建立教育理论和实践体系的目的，参照第七条。this system 回指首句的体系。纳入对象为知识、技能和素养，接纳它们的是国民基础教育与职业培训体系。原文未直接标明目的关系。
+
+Reading B makes the policy rationale explicit. The first system supplies the frame for the five aims. The second is the destination named in the first aim.
