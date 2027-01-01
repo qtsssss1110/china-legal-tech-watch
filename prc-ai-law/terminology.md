@@ -74,3 +74,8 @@
 | 13 | 普惠易用 | widely accessible and easy to use | 算力服务，避免 universally | 项目译法 |
 | 13 | 绿色低碳 | green and low-carbon | 沿用第九条 | [上海市政府英文网双语规划，第 69 页](https://english.shanghai.gov.cn/cmsres/84/84329cf63a0e4ad8a81a93bc3cc2caea/1793b1a79020d04cc326d084c2bb5d47.pdf#page=69) |
 | 13 | 安全可信 | safe and trustworthy | 算力服务体系 | 项目译法 |
+| 14 | 建立健全 | establish and improve | 待审，个人信息保护制度 | [个人信息保护法第11条](https://en.spp.gov.cn/2021-12/29/c_948419.htm) |
+| 14 | 数据产权、流通交易、收益分配与安全治理 | data property rights, data circulation and trading, revenue distribution and data security governance | 待审。2022 年“数据二十条”同序四项，英文为报道，补出 data 以示范围 | [政策原文](https://www.nia.gov.cn/n794014/n1050181/n1050479/c1562809/content.html) · [中国政府网转载 China Daily](https://english.www.gov.cn/policies/policywatch/202212/21/content_WS63a264e0c6d0a757729e4a23.html) |
+| 14 | 收益分配 | revenue distribution / income distribution | 待审，后者也是同组四项的用例 | [数字中国建设峰会英文网](https://www.szzg.gov.cn/2026/english/dn/202603/t20260325_5300486.htm) |
+| 14 | 高质量数据集 | high-quality datasets | 待审，AI 领域 | [国新网](https://english.scio.gov.cn/pressroom/2026-03/25/content_118400894.html) |
+| 14 | 数据依法安全有序流通 | the safe and orderly circulation of data in accordance with the law | 待审，发布会用 flow of data，拟沿用本条 circulation | [海南自贸港国新办发布会](https://english.scio.gov.cn/m/pressroom/2020-06/12/content_76154666_2.htm) |
