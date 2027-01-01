@@ -226,7 +226,7 @@ The State shall, in accordance with major development strategies and the needs o
 
 ## C2-S1-A12-P1
 
-**2026-12-31 · [第十二条 / Article 12](2026-12-31/confirmed/C2-S1-A12-P1.md) · 逻辑关系初评待确认，正文不变**
+**2026-12-31 · [第十二条 / Article 12](2026-12-31/confirmed/C2-S1-A12-P1.md) · 已确认 A，八项并列，正文不变**
 
 国家加强人工智能基础研究系统布局，支持开展人工智能基础理论研究和前沿技术、关键核心技术攻关，鼓励开展多路径技术探索，支持人工智能与各学科交叉融合创新，推动原始创新，加强知识产权保护，引导优化科研项目布局和资源配置，促进科技成果转化。
 
@@ -242,6 +242,11 @@ The State shall strengthen the systematic layout of basic research in artificial
 | B 前四项以推动原始创新为目的，第六、七项以促进成果转化为目的 | 合理 | 两组均以概括性目标收尾。知识产权保护与科研资源配置也服务于基础研究，分组会收窄其独立性。 |
 | C 仅第四与第五、第七与第八项分别构成手段和目的 | 尚可 | 两处相邻且语义相关，但无法仅凭相邻排除更早的措施。 |
 | D 前七项共同为了促进科技成果转化 | 不太合理 | 会把基础研究和原始创新全部置于成果转化目标之下。 |
+| E 首项为总任务，后七项列举其内容 | 合理 | 「系统布局」有概括性，但「基础研究」难以完整涵盖知识产权保护和成果转化。 |
+| F 后七项均为首项目的 | 尚可 | 加强基础研究布局与加强知识产权保护之间的目的关系较弱。 |
+| G 后七项均为实现首项的手段 | 尚可 | 促进成果转化如何实现基础研究布局，原文没有交代。 |
+
+确认 A。八项可独立承接「国家」，保留第三项后的断句。
 
 ### B · 两组目的 / Alternative
 
@@ -264,6 +269,23 @@ The State shall guide the optimisation of the nationwide layout of computing res
 A 将四项都读作基础设施。B 保留原文的「水资源」和「网络」作为独立对象，容许考虑水资源禀赋及供应条件。原文没有逐项重复「基础设施」，也未明示仅指数据基础设施。定稿采用 B，未把它视为唯一可能的解释。
 
 Reading A makes infrastructure the head of all four terms. B leaves water resources and networks as independent objects. It preserves the possibility that water availability itself matters to the siting of computing resources. This is an editorial choice about scope.
+### 第十三条逻辑关系复审 · 初评待确认
+
+以下按五个谓语组编号，保留前述 B 对「基础设施」的修饰范围判断。
+
+| 读法 | 初评 | 理由与疑点 |
+|---|---|---|
+| 1 五项并列（现行） | 非常合理，首选 | 「其」回指算力资源，不决定谓语层级。提升供给水平和使用效能、推动形成服务体系均可独立成项。 |
+| 2 前三项共同指向后两项目的 | 非常合理 | 布局和参与机制是具体措施，供给、使用和服务体系体现政策目标。 |
+| 3 前四项以第五项为共同目的 | 合理 | 服务体系能统摄供给和使用，但不能据此断定前四项只有这一指向。 |
+| 4 前三项指向第四项，再指向第五项 | 尚可 | 提升供给和使用效能并不直接解释安全可信等全部属性。 |
+| 5 第一项统摄后四项 | 不太合理 | 协同布局可视为优化布局的具体内容，运营参与和服务体系则超出空间布局。 |
+| 6 前两项并列，第三项独自指向后两项 | 尚可 | 相邻关系支持这种读法，但布局同样影响供给水平和使用效能。 |
+
+**方案 2 对照稿**
+
+The State shall guide the optimisation of the nationwide layout of computing resources, advance their coordinated layout with energy, water resources, networks and data infrastructure, and support and guide the participation of social forces in the construction and operation of computing power infrastructure to enhance the supply and utilisation efficiency of computing power and to advance the establishment of a computing power service system that is widely accessible and easy to use, green and low-carbon, safe and trustworthy.
+
 ## C2-S1-A15-P1
 
 **2026-12-31 · [第十五条](2026-12-31/confirmed/C2-S1-A15-P1.md) · 已确认 B 修订稿 / Revised B adopted**
