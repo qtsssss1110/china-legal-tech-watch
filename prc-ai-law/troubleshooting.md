@@ -21,3 +21,21 @@ The State shall establish a coordination mechanism for artificial intelligence t
 「统筹和推进落实」与「部门协同」都能具体说明协调机制要解决什么问题。采用 B，以 to strengthen 和 to enhance 表达两项目的。原文未明示这一关系，故保留 A 供复核。
 
 **Editorial decision.** The three verbs share a subject and can be read in parallel. We chose B because the last two phrases describe what the coordination mechanism is intended to achieve. The two infinitives make that interpretation explicit where the Chinese leaves it open.
+
+## C1-A6-P1
+
+**2026-12-31 · [第六条 / Article 6](2026-12-31/confirmed/C1-A6-P1.md) · 已确认 A / A adopted**
+
+国家支持构建人工智能全链条发展生态，完善高效协同的人工智能创新体系，促进人工智能科技创新、应用创新、工程创新，深化拓展人工智能应用场景，推动人工智能赋能高质量发展。
+
+### A · 五个并列谓语 / Five coordinated predicates
+
+The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development, improve the system for efficient and collaborative innovation in artificial intelligence, promote innovation in artificial intelligence science and technology, applications and engineering, deepen and broaden the application of artificial intelligence across different settings, and promote the use of artificial intelligence to enable high-quality development.
+
+### B · 末句表达共同目的 / A shared aim
+
+The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development, improve the system for efficient and collaborative innovation in artificial intelligence, promote innovation in artificial intelligence science and technology, applications and engineering, deepen and broaden the application of artificial intelligence across different settings, thereby enabling artificial intelligence to drive high-quality development.
+
+「高质量发展」可理解为前四项的共同目标。但「推动」与前四个谓语一样能独立承接主语「国家」，且有独立的政策对象。定稿保留并列关系，避免将第五项仅写成前四项的效果。
+
+**Editorial decision.** High-quality development plausibly explains the first four measures. The fifth phrase also describes an action the State can take independently. We retained all five verbs under “shall” because “thereby” would make the last measure a consequence of the others.
