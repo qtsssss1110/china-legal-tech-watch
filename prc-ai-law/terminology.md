@@ -68,3 +68,5 @@
 - 人工智能素养 / artificial intelligence literacy — [中国政府网教育行动计划报道](https://english.www.gov.cn/news/202604/15/content_WS69df29e6c6d00ca5f9a0a6b1.html)。
 - 法治宣传教育 / publicity and education on the rule of law — [国新网关于法治宣传教育法的报道](https://english.scio.gov.cn/pressroom/2025-10/31/content_118152489.html)，参照法名。
 - 企业事业单位 / enterprises and public institutions — [最高检英文网刑法第 93 条](https://en.spp.gov.cn/2020-12/26/c_948417_4.htm)，仅参照机构名称，不带入该条的所有制限定。
+
+- 网络法治宣传教育 — 国务院新闻办公室《新时代的中国网络法治建设》第五部分首句（[中文](https://la.china-embassy.gov.cn/gdxw/202408/t20240819_11475938.htm) · [英文](https://english.scio.gov.cn/whitepapers/2023-03/16/content_85172148_7.htm)）采用 spreading knowledge of the rule of law in cyberspace。可类推使用 the rule of law in the field of artificial intelligence，但未核实「人工智能法治宣传教育」的直接对译。见[第十条审译记录](troubleshooting.md#c1-a10-p1)。
