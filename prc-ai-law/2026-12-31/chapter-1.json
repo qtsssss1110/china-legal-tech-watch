@@ -1,0 +1,128 @@
+[
+  {
+    "id": "C1-A1-P1",
+    "article": 1,
+    "paragraph": 1,
+    "pages": [
+      1
+    ],
+    "guide": "立法目的",
+    "en": "This Law is enacted to ensure that artificial intelligence is centred on people, directed towards good and used for the benefit of humanity, to improve the governance of artificial intelligence and to realise its full potential in advancing science and technology, promoting economic and social development, enabling culture to be passed on and developed, safeguarding national security, improving human well-being and serving other purposes."
+  },
+  {
+    "id": "C1-A2-P1",
+    "article": 2,
+    "paragraph": 1,
+    "pages": [
+      1
+    ],
+    "guide": "发展与治理的原则",
+    "en": "The development and governance of artificial intelligence are to take account of both development and security. They are to be guided by the principles of independent innovation, innovation driven by practical applications, collaboration across the ecosystem, openness and mutual benefit, and safety and controllability."
+  },
+  {
+    "id": "C1-A3-P1",
+    "article": 3,
+    "paragraph": 1,
+    "pages": [
+      1
+    ],
+    "guide": "境内开发、提供和使用",
+    "en": "This Law applies to the development, provision or use of artificial intelligence within the territory of the People’s Republic of China."
+  },
+  {
+    "id": "C1-A3-P2",
+    "article": 3,
+    "paragraph": 2,
+    "pages": [
+      1
+    ],
+    "guide": "从境外向境内提供",
+    "en": "This Law also applies where an organisation or individual outside the territory of the People’s Republic of China supplies artificial intelligence into that territory.",
+    "note": "The direction of supply matters. The text does not specify a targeting test or require a local establishment."
+  },
+  {
+    "id": "C1-A3-P3",
+    "article": 3,
+    "paragraph": 3,
+    "pages": [
+      1
+    ],
+    "guide": "境外活动引起的法律责任",
+    "en": "Where the development, provision or use of artificial intelligence outside the territory of the People’s Republic of China endangers China’s national security or the public interest, or infringes the lawful rights and interests of an organisation or individual within that territory, those responsible are to be held legally liable in accordance with law.",
+    "note": "The first two paragraphs expressly address application. The third addresses the pursuit of liability. Rendering all three as “This Law applies” would erase that distinction."
+  },
+  {
+    "id": "C1-A4-P1",
+    "article": 4,
+    "paragraph": 1,
+    "pages": [
+      1
+    ],
+    "guide": "定义涵盖技术及其应用形态",
+    "en": "In this Law, “artificial intelligence” means technologies and forms of application, including products and services, that comprise elements and components such as data, algorithms, computing power and models and can, with a degree of autonomy, perform tasks such as making predictions, generating outputs, making recommendations, taking decisions and carrying out actions.",
+    "note": "Both lists are illustrative. “Systems” alone would obscure the express inclusion of technologies, products and services."
+  },
+  {
+    "id": "C1-A5-P1",
+    "article": 5,
+    "paragraph": 1,
+    "pages": [
+      1,
+      2
+    ],
+    "guide": "国家协调机制与部门协作",
+    "en": "The State establishes a coordination mechanism for artificial intelligence to strengthen overall planning and implementation in areas including development, governance, safety and security, and international cooperation, and to improve coordination between departments.",
+    "note": "The sentence continues across printed pages 7 and 8."
+  },
+  {
+    "id": "C1-A6-P1",
+    "article": 6,
+    "paragraph": 1,
+    "pages": [
+      2
+    ],
+    "guide": "创新体系与应用拓展",
+    "en": "The State supports the creation of an ecosystem spanning every stage of the development of artificial intelligence. It improves the efficiency and coordination of the innovation system for artificial intelligence, promotes scientific, technological, applied and engineering innovation, extends and deepens the use of artificial intelligence in practice and promotes its use to support high-quality development."
+  },
+  {
+    "id": "C1-A7-P1",
+    "article": 7,
+    "paragraph": 1,
+    "pages": [
+      2
+    ],
+    "guide": "全生命周期风险防治",
+    "en": "The State supports the establishment of a system for preventing and controlling safety and security risks throughout the life cycle of artificial intelligence. It strengthens the capacity to keep artificial intelligence safe, secure and under control, takes effective steps to prevent risks, maintains economic and social order and safeguards national interests, the public interest and the lawful rights and interests of organisations and individuals."
+  },
+  {
+    "id": "C1-A8-P1",
+    "article": 8,
+    "paragraph": 1,
+    "pages": [
+      2
+    ],
+    "guide": "伦理要求与人类控制",
+    "en": "Anyone engaging in activities involving artificial intelligence must observe ethical principles, promote core socialist values, foster a strong sense of community for the Chinese nation, respect the values shared by all humanity, promote sustainable human development and ensure that artificial intelligence remains under human control at all times.",
+    "note": "“Under human control at all times” leaves open how control is exercised. A requirement for human approval of every decision would add a procedure."
+  },
+  {
+    "id": "C1-A9-P1",
+    "article": 9,
+    "paragraph": 1,
+    "pages": [
+      2
+    ],
+    "guide": "绿色低碳与资源节约",
+    "en": "Anyone engaging in activities involving artificial intelligence must comply with national development objectives for green and low-carbon development and resource conservation, contribute to building an ecological civilisation and promote the sustainable development of the economy, society and the natural environment."
+  },
+  {
+    "id": "C1-A10-P1",
+    "article": 10,
+    "paragraph": 1,
+    "pages": [
+      2
+    ],
+    "guide": "公众教育与共同参与",
+    "en": "The State supports public education about artificial intelligence and the rule of law, promotes literacy in artificial intelligence throughout society and encourages relevant government departments, industry bodies, research institutions, enterprises, public institutions, individuals and others to participate jointly in the development and governance of artificial intelligence."
+  }
+]
