@@ -30,15 +30,21 @@ The State shall establish a coordination mechanism for artificial intelligence t
 
 ### A · 五个并列谓语 / Five coordinated predicates
 
-The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development, improve the system for efficient and collaborative innovation in artificial intelligence, promote innovation in artificial intelligence science and technology, applications and engineering, expand the range of use cases for artificial intelligence and deepen its application within them, and promote the use of artificial intelligence to enable high-quality development.
+The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development, improve the efficiency and collaborative capacity of the artificial intelligence innovation system, promote innovation in artificial intelligence science and technology, applications and engineering, expand the range of application scenarios for artificial intelligence and deepen its application within them, and advance the use of artificial intelligence to enable high-quality development.
 
 ### B · 末句表达共同目的 / A shared aim
 
-The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development, improve the system for efficient and collaborative innovation in artificial intelligence, promote innovation in artificial intelligence science and technology, applications and engineering, expand the range of use cases for artificial intelligence and deepen its application within them, thereby enabling artificial intelligence to drive high-quality development.
+The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development, improve the efficiency and collaborative capacity of the artificial intelligence innovation system, promote innovation in artificial intelligence science and technology, applications and engineering, expand the range of application scenarios for artificial intelligence and deepen its application within them, thereby enabling artificial intelligence to drive high-quality development.
 
 「高质量发展」可理解为前四项的共同目标。但「推动」与前四个谓语一样能独立承接主语「国家」，且有独立的政策对象。定稿保留并列关系，避免将第五项仅写成前四项的效果。
 
 **Editorial decision.** High-quality development plausibly explains the first four measures. The fifth phrase also describes an action the State can take independently. We retained all five verbs under “shall” because “thereby” would make the last measure a consequence of the others.
+
+### 修饰关系 · Scope of the modifiers
+
+旧译 improve the system for efficient and collaborative innovation in artificial intelligence 将「高效协同」归于创新活动。定稿将其归于体系本身，capacity 为表达协同能力所补的词。
+
+The approved reading attributes efficiency and collaborative capacity to the innovation system as a whole. The previous wording attached both qualities to innovation itself.
 
 ## C1-A7-P1
 
