@@ -99,3 +99,21 @@ The State shall support the dissemination and popularisation of knowledge about 
 两项活动并列。「人工智能」仅出现一次，语法上可将「法治宣传教育」独立理解。后文聚焦人工智能素养和人工智能治理，支持将人工智能理解为两项共同的领域限定。B 在英文中明示该语境，参照[术语库](terminology.md)所引网络法治白皮书的句式。该先例可支持措辞，不能解决本条的修饰范围。
 
 Both readings coordinate two activities. B makes the shared subject matter explicit because the rest of the provision concerns AI literacy and participation in AI governance. The white paper supports the English construction only.
+
+## C2-S1-A11-P1
+
+**2026-12-31 · [第十一条 / Article 11](2026-12-31/confirmed/C2-S1-A11-P1.md) · 已确认 B / B adopted**
+
+国家根据重大发展战略和人工智能发展需要，制定人工智能发展相关规划和政策措施，引导和促进人工智能科技创新、应用推广和产业发展。
+
+### A · 并列 / Parallel duties
+
+The State shall, in accordance with major development strategies and the needs of artificial intelligence development, formulate relevant plans and policy measures and guide and promote scientific and technological innovation, wider application and industrial development in the field of artificial intelligence.
+
+### B · 目的 / Purpose
+
+The State shall, in accordance with major development strategies and the needs of artificial intelligence development, formulate relevant plans and policy measures to guide and promote scientific and technological innovation, wider application and industrial development in the field of artificial intelligence.
+
+「制定」与「引导和促进」可共用主语。定稿将后者理解为制定规划和政策措施的目的，末尾的领域限定语适用于三项并列内容。
+
+The infinitive identifies the purpose of the plans and policy measures. The final reference to artificial intelligence qualifies all three objects of “guide and promote”.
