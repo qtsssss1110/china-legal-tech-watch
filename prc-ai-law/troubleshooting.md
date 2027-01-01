@@ -43,11 +43,11 @@ The State shall establish an artificial intelligence coordination mechanism for 
 
 ## C1-A6-P1
 
-**2026-12-31 · [第六条 / Article 6](2026-12-31/confirmed/C1-A6-P1.md) · 已确认 B / B adopted**
+**2026-12-31 · [第六条 / Article 6](2026-12-31/confirmed/C1-A6-P1.md) · 已确认 A / A adopted**
 
 国家支持构建人工智能全链条发展生态，完善高效协同的人工智能创新体系，促进人工智能科技创新、应用创新、工程创新，深化拓展人工智能应用场景，推动人工智能赋能高质量发展。
 
-### A · 原定稿，五个并列谓语 / Five coordinated predicates
+### A · 定稿，五个并列谓语 / Five coordinated predicates
 
 The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development, improve the efficiency and collaborative capacity of the artificial intelligence innovation system, promote innovation in artificial intelligence science and technology, applications and engineering, expand the range of application scenarios for artificial intelligence and deepen its application within them, and advance the use of artificial intelligence to enable high-quality development.
 
@@ -63,7 +63,7 @@ The State shall support the establishment of an ecosystem spanning all stages of
 
 The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development, improve the efficiency and collaborative capacity of the artificial intelligence innovation system, promote innovation in artificial intelligence science and technology, applications and engineering, expand the range of application scenarios for artificial intelligence and deepen its application within them, thereby enabling artificial intelligence to drive high-quality development.
 
-初审采用 A，因为五个谓语均可承接「国家」，且旧版 B 的 thereby 容易把「推动」写成自然结果。复审采用新版 B。第六、七条均以「国家支持构建」起句，分述发展与安全。参照第七条从「提升」起列明目的，第六条从「完善」起列明四项目的。C 将完善创新体系视为另一项独立措施，也符合语法。原文未明示目的关系，条文结构相似只是支持这一判断的理由之一。
+初审采用 A，因为五个谓语均可承接「国家」，且旧版 B 的 thereby 容易把「推动」写成自然结果。上轮复审曾采用新版 B。第六、七条均以「国家支持构建」起句，分述发展与安全。参照第七条从「提升」起列明目的，第六条从「完善」起列明四项目的。C 将完善创新体系视为另一项独立措施，也符合语法。原文未明示目的关系，条文结构相似只是支持这一判断的理由之一。
 
 The revised B treats the four phrases beginning with 完善 as aims of supporting the establishment of the ecosystem. The parallel opening of Articles 6 and 7 supports this reading. The Chinese also permits an independent duty to improve the innovation system, as in C.
 
@@ -73,7 +73,7 @@ The revised B treats the four phrases beginning with 完善 as aims of supportin
 
 The approved reading attributes efficiency and collaborative capacity to the innovation system as a whole. The previous wording attached both qualities to innovation itself.
 
-### 逻辑关系复审 · 待确认，正文保留 B
+### 逻辑关系复审 · 已确认恢复 A
 
 | 读法 | 初评 | 依据与疑点 |
 |---|---|---|
@@ -89,7 +89,7 @@ The approved reading attributes efficiency and collaborative capacity to the inn
 
 The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development, improve the efficiency and collaborative capacity of the artificial intelligence innovation system, promote innovation in artificial intelligence science and technology, applications and engineering, and expand the range of application scenarios for artificial intelligence and deepen its application within them to advance the use of artificial intelligence to enable high-quality development.
 
-D 保留 to advance，区别于旧版 B 的 thereby。A 中 to enable 仅说明人工智能的用途，不支配前四项。初评建议恢复 A，待确认。
+D 保留 to advance，区别于旧版 B 的 thereby。A 中 to enable 仅说明人工智能的用途，不支配前四项。已确认恢复 A。各项均有明确的人工智能语境，原文不足以唯一确定手段与目的的方向。
 
 ## C1-A7-P1
 
@@ -108,6 +108,24 @@ The State shall support the establishment of a prevention and control system for
 各谓语可共用主语「国家」。按体系功能理解，目的关系也可从「提升」开始。B 将后五项均理解为支持构建体系的目的，旧译另起一句列出，现以五个后置不定式表达，原文没有明示这一层次。定稿采用 B，以体系功能解释其目的。「防治」译作 prevention and control，区别于「治理」governance。
 
 The parallel verbs can all take the State as their subject. We adopted B because the five phrases describe the functions of the system. This reading treats the five phrases beginning with 提升 as aims of supporting the establishment of the system. The Chinese leaves that relationship implicit.
+
+### 逻辑关系复审 · 初评待确认，正文仍为 B
+
+| 读法 | 初评 | 依据与疑点 |
+|---|---|---|
+| A 六项并列 | 尚可 | 均能承接「国家」，但末三项缺少人工智能领域限定，须从前文补足。 |
+| B 支持构建体系，后列五项目的 | 非常合理，首选译法 | 五项可共同说明为何支持构建体系。保留三个「维护」的并列，不强定前两项与后三项的从属关系。 |
+| C 两项直接目的，三项最终目的 | 非常合理，首选语义分析 | 从「维护」起，宾语由人工智能能力与风险转为受保护的秩序、利益和权益。可解释政策层次，原文未明说后三项只从属于前两项。 |
+| D 后五项均为体系职能 | 合理 | 防范风险与体系职能直接对应。维护各类利益更接近整体政策目标。 |
+| E 前三项并列，后三项为共同目的 | 合理 | 前三项均明示人工智能，但「防治体系」与「防范风险」的紧密联系支持从更早处读出目的。 |
+| F 后五项均为构建体系的手段 | 不太合理 | 维护权益难以说明体系如何建成。 |
+| G 后五项均为已实现的效果 | 非常不合理 | 原文未断言支持构建体系就会产生这些效果。 |
+
+**C 对照拟译 / Alternative C**
+
+The State shall support the establishment of a prevention and control system for safety risks throughout the life cycle of artificial intelligence to enhance the capacity to ensure the safety and controllability of artificial intelligence and to guard effectively against safety risks arising from artificial intelligence, with the ultimate aims of safeguarding economic and social order, safeguarding national interests and the public interest, and safeguarding the legitimate rights and interests of organisations and individuals.
+
+C 中 ultimate 是译者补出的层次，供比较。B 可容纳 C 的理解。
 
 ## C1-A8-P1
 
