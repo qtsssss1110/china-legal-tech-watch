@@ -197,8 +197,8 @@ The final phrase may describe a third action or explain why the State makes use 
 
 ### C · 建立体系的两项目的 / Two purposes of the system
 
-The State shall support the establishment of a financial services system that meets the financing needs of artificial intelligence throughout its life cycle, with a view to harnessing the multilevel capital market and attracting non-governmental investment in an orderly manner.
+The State shall support the establishment of a financial services system that meets the financing needs of artificial intelligence throughout its life cycle. The purposes of this system are to harness the multilevel capital market and to attract non-governmental investment in an orderly manner.
 
-定稿以 with a view to 统领两个并列动名词。「发挥」和「吸引」一起说明支持构建金融服务体系的目的。这是审译选择，中文没有明示目的关系。
+原稿用 with a view to。现沿用第十六条的 The purposes of this system are to … and to …，分别列明两项目的。「发挥」和「吸引」一起说明支持构建金融服务体系的目的。这是审译选择，中文没有明示目的关系。
 
 Both harnessing the capital market and attracting investment explain why the State supports establishing the financial services system.
