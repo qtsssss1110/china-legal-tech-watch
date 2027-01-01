@@ -24,21 +24,29 @@ The State shall establish a coordination mechanism for artificial intelligence t
 
 ## C1-A6-P1
 
-**2026-12-31 · [第六条 / Article 6](2026-12-31/confirmed/C1-A6-P1.md) · 已确认 A / A adopted**
+**2026-12-31 · [第六条 / Article 6](2026-12-31/confirmed/C1-A6-P1.md) · 已确认 B / B adopted**
 
 国家支持构建人工智能全链条发展生态，完善高效协同的人工智能创新体系，促进人工智能科技创新、应用创新、工程创新，深化拓展人工智能应用场景，推动人工智能赋能高质量发展。
 
-### A · 五个并列谓语 / Five coordinated predicates
+### A · 原定稿，五个并列谓语 / Five coordinated predicates
 
 The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development, improve the efficiency and collaborative capacity of the artificial intelligence innovation system, promote innovation in artificial intelligence science and technology, applications and engineering, expand the range of application scenarios for artificial intelligence and deepen its application within them, and advance the use of artificial intelligence to enable high-quality development.
 
-### B · 末句表达共同目的 / A shared aim
+### B · 一项措施，四项目的 / One measure and four aims
+
+The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development to improve the efficiency and collaborative capacity of the artificial intelligence innovation system to promote innovation in artificial intelligence science and technology, applications and engineering, to expand the range of application scenarios for artificial intelligence and deepen its application within them, and to advance the use of artificial intelligence to enable high-quality development.
+
+### C · 两项措施，三项目的 / Two measures and three aims
+
+The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development, improve the efficiency and collaborative capacity of the artificial intelligence innovation system to promote innovation in artificial intelligence science and technology, applications and engineering, to expand the range of application scenarios for artificial intelligence and deepen its application within them, and to advance the use of artificial intelligence to enable high-quality development.
+
+### 旧版 B · 仅末项为共同目标 / Earlier B, final clause only
 
 The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development, improve the efficiency and collaborative capacity of the artificial intelligence innovation system, promote innovation in artificial intelligence science and technology, applications and engineering, expand the range of application scenarios for artificial intelligence and deepen its application within them, thereby enabling artificial intelligence to drive high-quality development.
 
-「高质量发展」可理解为前四项的共同目标。但「推动」与前四个谓语一样能独立承接主语「国家」，且有独立的政策对象。定稿保留并列关系，避免将第五项仅写成前四项的效果。
+初审采用 A，因为五个谓语均可承接「国家」，且旧版 B 的 thereby 容易把「推动」写成自然结果。复审采用新版 B。第六、七条均以「国家支持构建」起句，分述发展与安全。参照第七条从「提升」起列明目的，第六条从「完善」起列明四项目的。C 将完善创新体系视为另一项独立措施，也符合语法。原文未明示目的关系，条文结构相似只是支持这一判断的理由之一。
 
-**Editorial decision.** High-quality development plausibly explains the first four measures. The fifth phrase also describes an action the State can take independently. We retained all five verbs under “shall” because “thereby” would make the last measure a consequence of the others.
+The revised B treats the four phrases beginning with 完善 as aims of supporting the establishment of the ecosystem. The parallel opening of Articles 6 and 7 supports this reading. The Chinese also permits an independent duty to improve the innovation system, as in C.
 
 ### 修饰关系 · Scope of the modifiers
 
