@@ -81,3 +81,5 @@
 
 - 关键核心技术攻关 / efforts to achieve breakthroughs in key and core technologies，参照[中国政府网工业报道](https://english.www.gov.cn/news/202501/21/content_WS678f86dec6d0868f4e8ef07c.html)。
 - 科技成果转化 / translating scientific and technological achievements into practical applications，参照[国新办英文发布会](https://english.scio.gov.cn/m/pressroom/node_8021725.html)。
+- 基础研究系统布局 / systematic layout of basic research。2026 年 4 月 30 日加强基础研究座谈会报道（[中文](https://www.cac.gov.cn/2026-04/30/c_1779289288849028.htm) · [英文](https://english.www.gov.cn/news/202604/30/content_WS69f2fcbbc6d00ca5f9a0ab7f.html)）将统筹谋划和系统布局分别译为 overall planning 和 systematic layout。[国新办十五五规划纲要草案吹风会](https://english.scio.gov.cn/pressroom/2026-03/27/content_118409291_10.html)也用 layout。[另一场发布会](https://english.scio.gov.cn/m/pressroom/node_9017687.html)有 systematic planning in basic research。均为政策语境。
+- 科研项目布局 / layout of scientific research projects。见[中美科学基金项目对比分析的双语摘要](https://journals.istic.ac.cn/qqkjjjlw/ch/reader/view_abstract.aspx?file_no=202106009)，属学术用例，未核实同词组的法规英译。两处用词均待确认。
