@@ -179,7 +179,7 @@ Reading B makes the policy rationale explicit. The first system supplies the fra
 
 ## C2-S1-A17-P1
 
-**2026-12-31 · [第十七条，第 10 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=4) · 待审 / Open**
+**2026-12-31 · [第十七条](2026-12-31/confirmed/C2-S1-A17-P1.md) · 已确认 C / C adopted**
 
 国家支持构建适应人工智能全生命周期融资需求的金融服务体系，发挥多层次资本市场作用，吸引社会资本有序参与。
 
@@ -191,6 +191,14 @@ The State shall support the establishment of a financial services system that me
 
 The State shall support the establishment of a financial services system that meets the financing needs of artificial intelligence throughout its life cycle. It shall make use of the multilevel capital market to attract non-governmental investment in an orderly manner.
 
-A 让三个动词共用国家作主语。B 将吸引资本理解为发挥资本市场作用的目的。两版均以 investment 表达资本参与，in an orderly manner 的位置可能使其修饰吸引行为，仍需审议。
+A 让三个动词共用国家作主语。B 将吸引资本理解为发挥资本市场作用的目的。三版均以 investment 表达资本参与。中文「有序」直接修饰「参与」，英文句尾状语亦可能被理解为修饰吸引行为。
 
 The final phrase may describe a third action or explain why the State makes use of the capital market.
+
+### C · 建立体系的两项目的 / Two purposes of the system
+
+The State shall support the establishment of a financial services system that meets the financing needs of artificial intelligence throughout its life cycle, with a view to harnessing the multilevel capital market and attracting non-governmental investment in an orderly manner.
+
+定稿以 with a view to 统领两个并列动名词。「发挥」和「吸引」一起说明支持构建金融服务体系的目的。这是审译选择，中文没有明示目的关系。
+
+Both harnessing the capital market and attracting investment explain why the State supports establishing the financial services system.
