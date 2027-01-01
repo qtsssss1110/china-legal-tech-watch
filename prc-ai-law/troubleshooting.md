@@ -117,3 +117,21 @@ The State shall, in accordance with major development strategies and the needs o
 「制定」与「引导和促进」可共用主语。定稿将后者理解为制定规划和政策措施的目的，末尾的领域限定语适用于三项并列内容。
 
 The infinitive identifies the purpose of the plans and policy measures. The final reference to artificial intelligence qualifies all three objects of “guide and promote”.
+
+## C2-S1-A13-P1
+
+**2026-12-31 · [第十三条](2026-12-31/confirmed/C2-S1-A13-P1.md) · 已确认 B / B adopted**
+
+国家引导优化全国算力资源布局，推进其与能源、水资源、网络、数据基础设施的协同布局，支持和引导社会力量参与算力基础设施的建设和运营，提升算力供给水平和使用效能，推动形成普惠易用、绿色低碳、安全可信的算力服务体系。
+
+### A · 共同中心词 / Shared head
+
+The State shall guide the optimisation of the nationwide layout of computing resources and advance their coordinated layout with energy, water, network and data infrastructure. It shall support and guide the participation of social forces in the construction and operation of computing power infrastructure, enhance the supply and utilisation efficiency of computing power, and advance the establishment of a computing power service system that is widely accessible and easy to use, green and low-carbon, safe and trustworthy.
+
+### B · 仅与数据成词 / Local attachment
+
+The State shall guide the optimisation of the nationwide layout of computing resources and advance their coordinated layout with energy, water resources, networks and data infrastructure. It shall support and guide the participation of social forces in the construction and operation of computing power infrastructure, enhance the supply and utilisation efficiency of computing power, and advance the establishment of a computing power service system that is widely accessible and easy to use, green and low-carbon, safe and trustworthy.
+
+A 将四项都读作基础设施。B 保留原文的「水资源」和「网络」作为独立对象，容许考虑水资源禀赋及供应条件。原文没有逐项重复「基础设施」，也未明示仅指数据基础设施。定稿采用 B，未把它视为唯一可能的解释。
+
+Reading A makes infrastructure the head of all four terms. B leaves water resources and networks as independent objects. It preserves the possibility that water availability itself matters to the siting of computing resources. This is an editorial choice about scope.
