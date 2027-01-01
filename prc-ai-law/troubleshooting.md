@@ -137,7 +137,7 @@ A 将四项都读作基础设施。B 保留原文的「水资源」和「网络�
 Reading A makes infrastructure the head of all four terms. B leaves water resources and networks as independent objects. It preserves the possibility that water availability itself matters to the siting of computing resources. This is an editorial choice about scope.
 ## C2-S1-A15-P1
 
-**2026-12-31 · 第十五条 · 倾向 B，全文待确认 / B preferred, wording pending**
+**2026-12-31 · [第十五条](2026-12-31/confirmed/C2-S1-A15-P1.md) · 已确认 B 修订稿 / Revised B adopted**
 
 国家支持完善场景资源开放、配置与管理规则，培育和开放人工智能应用场景。
 
@@ -157,4 +157,4 @@ The State can open up application scenarios directly. Reading B instead presents
 
 To cultivate and open up application scenarios for artificial intelligence, the State shall support the improvement of rules governing the opening up, allocation and management of scenario resources.
 
-目的短语前置，使其修饰国家支持完善规则这一整体行动。opening up 与 open up 对应原文两处「开放」，措辞待确认。
+目的短语前置，使其修饰国家支持完善规则这一整体行动。opening up 与 open up 对应原文两处「开放」，定稿沿用第六条 application scenarios。
