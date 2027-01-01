@@ -169,22 +169,26 @@ The State shall support the dissemination and popularisation of knowledge about 
 
 Both readings coordinate two activities. B makes the shared subject matter explicit because the rest of the provision concerns AI literacy and participation in AI governance. The white paper supports the English construction only.
 
-### 第十条逻辑关系复审 · 待确认
+### 第十条逻辑关系复审 · 方案 3 评级最高，译文待确认
 
 沿用两项宣传教育共用「人工智能」这一限定的 B 精简版。以下编号只讨论「支持」「提高」「推动」的关系。[现行正文](2026-12-31/confirmed/C1-A10-P1.md)
 
-| 读法 | 初评 | 理由与疑点 |
+| 读法 | 复评 | 理由与疑点 |
 |---|---|---|
-| 1 三项并列（现行） | 非常合理 | 三项各有明确的人工智能语境。提高素养还可通过其他方式实现。 |
-| 2 支持宣传教育以提高素养，另行推动共同参与 | 非常合理，略倾向 | 宣传普及与素养直接相连。「推动」引入明确的参与者清单，转向发展和治理，适宜保留为独立任务。 |
-| 3 提高素养和推动参与都是宣传教育的目的 | 合理 | 教育可促进参与，但对部门、行业组织等的动员未必依赖宣传教育。 |
-| 4 通过教育提高素养，进而推动参与 | 尚可 | 对个人较自然，但把组织参与也系于全社会素养，推断较多。 |
-| 5 支持宣传教育、提高素养，共同为了推动参与 | 尚可 | 素养有助于参与，原文未说明其主要指向就是参与。 |
-| 6 后两项均为既成结果 | 非常不合理 | 「推动」仍表示行动，未保证参与已经实现。 |
+| 1 三项并列（现行） | 合理 | 三项各有明确的人工智能语境。提高素养还可通过其他方式实现。 |
+| 2 支持宣传教育以提高素养，另行推动共同参与 | 尚可 | 宣传普及与素养直接相连。「推动」引入明确的参与者清单，转向发展和治理，但列举主体本身不足以划定独立任务。 |
+| 3 提高素养和推动参与都是宣传教育的目的 | 非常合理 | 两项可同为宣传教育的目标。推动多方参与还可借助其他措施，不影响其作为宣传教育目的之一。 |
+| 4 通过教育提高素养，进而推动参与 | 合理 | 对个人较自然，但把组织参与也系于全社会素养，推断较多。 |
+| 5 支持宣传教育、提高素养，共同为了推动参与 | 合理 | 素养有助于参与，原文未说明其主要指向就是参与。 |
+| 6 后两项均为既成结果 | 不合理 | 「推动」仍表示行动，未保证参与已经实现。 |
 
-**方案 2 拟译**
+**方案 2 对照稿**
 
 The State shall support the dissemination and popularisation of knowledge about artificial intelligence and the promotion of public understanding of the rule of law in the field of artificial intelligence to enhance artificial intelligence literacy throughout society. It shall advance the joint participation of relevant departments, industry organisations, research institutions, enterprises, public institutions, individuals and others in the development and governance of artificial intelligence.
+
+**方案 3 拟译 · 待确认**
+
+The State shall support the dissemination and popularisation of knowledge about artificial intelligence and the promotion of public understanding of the rule of law in the field of artificial intelligence to enhance artificial intelligence literacy throughout society and to advance the joint participation of relevant departments, industry organisations, research institutions, enterprises, public institutions, individuals and others in the development and governance of artificial intelligence.
 
 ## C2-S1-A11-P1
 
