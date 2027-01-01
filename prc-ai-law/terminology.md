@@ -2,7 +2,7 @@
 
 本表记录用语依据。优先查找相同语境的法律法规中英对照，其次查政府双语文件，再参考政府网站刊载的英文报道。注明原文差异和编辑判断。未找到对应先例时标为拟译。政府网站刊载不代表译文具有法律效力。
 
-## Article 9 · 2026-12-31 · 审译中
+## Article 9 · 2026-12-31 · 已确认
 
 | 中文 | English | 依据及限度 |
 |---|---|---|
@@ -16,7 +16,7 @@
 
 ## Articles 1–9 · 2026-12-31 · 回溯核校
 
-核校基准为 [草案第 7–8 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf)、第一至八条 confirmed 文本与第九条拟稿。中文核对忽略换页、空格及标点全半角。A–H 已确认，以下记录定稿选择。第九条待审。
+核校基准为 [草案第 7–8 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf)、第一至九条 confirmed 文本。中文核对忽略换页、空格及标点全半角。A–H 已确认，以下记录定稿选择。
 
 **同一草案的报道**　[司法部转载新华社英文稿，2026-12-30](https://en.moj.gov.cn/2026-12/30/c_1241443.htm)直接涉及第一、二、五、六、七条。它概述草案，不能据此推定立法机关认可某一英文措辞。
 
@@ -49,7 +49,7 @@
 
 - 高效协同的创新体系。同草案报道中 efficient 和 coordinated 修饰 system。定稿采用 improve the efficiency and collaborative capacity of the artificial intelligence innovation system。capacity 为编辑补词。
 - 应用场景。[国家数据局网站标准草案，第11页](https://www.nda.gov.cn/sjj/zwgk/tzgg/0407/ff808081-9b5e8626-019d-6849498b-0dd1.pdf#page=11)将数据产品字段译为 Use Cases。[GB/Z 42759-2023](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F13C6E8055ADC65B1DF9A121E596023A)与[卫生行业标准 WS/T 914—2026](https://www.nhc.gov.cn/fzs/c100048/202612/743217dcb6954c6ca42da380a9194d7d/files/WST%20914%E2%80%942026.pdf#page=1)在人工智能领域使用 application scenarios。按人工智能领域先例采用 application scenarios。全链条、工程创新、深化拓展的句式均为编辑选择。
-- 高质量发展见[“人工智能+”国际合作倡议](https://un.china-mission.gov.cn/eng/zgyw/202509/t20250924_11715960.htm)。定稿采用 advance the use of，与第一条及第九条拟稿统一用 advance 对应推动，promote 对应促进。
+- 高质量发展见[“人工智能+”国际合作倡议](https://un.china-mission.gov.cn/eng/zgyw/202509/t20250924_11715960.htm)。定稿采用 advance the use of，与第一条及第九条统一用 advance 对应推动，promote 对应促进。
 
 ### Article 7
 
@@ -61,4 +61,10 @@
 
 ### Article 9 · 补证
 
-[十九大报告双语文本](https://wsb.wuhu.gov.cn/ztzl/fyyd/7836086.html)同样使用 resource conservation 和 sustainable development。生态环境与可持续发展各自有依据；两者合为 sustainable development of the ecological environment 属项目拟译，未核实同句官方对照。注意国别拼写与实质措辞的差别。
+[十九大报告双语文本](https://wsb.wuhu.gov.cn/ztzl/fyyd/7836086.html)同样使用 resource conservation 和 sustainable development。生态环境与可持续发展各自有依据；两者合为 sustainable development of the ecological environment 属项目定稿，未核实同句官方对照。注意国别拼写与实质措辞的差别。
+
+## Article 10 · 2026-12-31 · 审译中
+
+- 人工智能素养 / artificial intelligence literacy — [中国政府网教育行动计划报道](https://english.www.gov.cn/news/202604/15/content_WS69df29e6c6d00ca5f9a0a6b1.html)。
+- 法治宣传教育 / publicity and education on the rule of law — [国新网关于法治宣传教育法的报道](https://english.scio.gov.cn/pressroom/2025-10/31/content_118152489.html)，参照法名。
+- 企业事业单位 / enterprises and public institutions — [最高检英文网刑法第 93 条](https://en.spp.gov.cn/2020-12/26/c_948417_4.htm)，仅参照机构名称，不带入该条的所有制限定。
