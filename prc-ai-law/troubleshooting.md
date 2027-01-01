@@ -30,11 +30,11 @@ The State shall establish a coordination mechanism for artificial intelligence t
 
 ### A · 五个并列谓语 / Five coordinated predicates
 
-The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development, improve the system for efficient and collaborative innovation in artificial intelligence, promote innovation in artificial intelligence science and technology, applications and engineering, deepen and broaden the application of artificial intelligence across different settings, and promote the use of artificial intelligence to enable high-quality development.
+The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development, improve the system for efficient and collaborative innovation in artificial intelligence, promote innovation in artificial intelligence science and technology, applications and engineering, expand the range of use cases for artificial intelligence and deepen its application within them, and promote the use of artificial intelligence to enable high-quality development.
 
 ### B · 末句表达共同目的 / A shared aim
 
-The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development, improve the system for efficient and collaborative innovation in artificial intelligence, promote innovation in artificial intelligence science and technology, applications and engineering, deepen and broaden the application of artificial intelligence across different settings, thereby enabling artificial intelligence to drive high-quality development.
+The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development, improve the system for efficient and collaborative innovation in artificial intelligence, promote innovation in artificial intelligence science and technology, applications and engineering, expand the range of use cases for artificial intelligence and deepen its application within them, thereby enabling artificial intelligence to drive high-quality development.
 
 「高质量发展」可理解为前四项的共同目标。但「推动」与前四个谓语一样能独立承接主语「国家」，且有独立的政策对象。定稿保留并列关系，避免将第五项仅写成前四项的效果。
 
@@ -42,18 +42,18 @@ The State shall support the establishment of an ecosystem spanning all stages of
 
 ## C1-A7-P1
 
-**2026-12-31 · [第七条 / Article 7](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=2) · 待审 / Open**
+**2026-12-31 · [第七条 / Article 7](2026-12-31/confirmed/C1-A7-P1.md) · 已确认 B / B adopted**
 
 国家支持构建覆盖人工智能全生命周期的安全风险防治体系，提升人工智能安全可控能力水平，有效防范人工智能安全风险，维护经济社会秩序，维护国家利益、社会公共利益，维护组织、个人合法权益。
 
 ### A · 并列 / Parallel duties
 
-The State shall support the establishment of a system for the prevention and control of safety risks throughout the life cycle of artificial intelligence, enhance the capacity to ensure the safety and controllability of artificial intelligence, effectively prevent safety risks arising from artificial intelligence, safeguard economic and social order, safeguard national interests and the public interest, and safeguard the legitimate rights and interests of organisations and individuals.
+The State shall support the establishment of a prevention and control system for safety risks throughout the life cycle of artificial intelligence, enhance the capacity to ensure the safety and controllability of artificial intelligence, effectively prevent safety risks arising from artificial intelligence, safeguard economic and social order, safeguard national interests and the public interest, and safeguard the legitimate rights and interests of organisations and individuals.
 
 ### B · 体系的目的 / Purposes of the system
 
-The State shall support the establishment of a system for the prevention and control of safety risks throughout the life cycle of artificial intelligence. The purposes of the system are to enhance the capacity to ensure the safety and controllability of artificial intelligence, to guard effectively against safety risks arising from artificial intelligence, to safeguard economic and social order, to safeguard national interests and the public interest, and to safeguard the legitimate rights and interests of organisations and individuals.
+The State shall support the establishment of a prevention and control system for safety risks throughout the life cycle of artificial intelligence. The purposes of the system are to enhance the capacity to ensure the safety and controllability of artificial intelligence, to guard effectively against safety risks arising from artificial intelligence, to safeguard economic and social order, to safeguard national interests and the public interest, and to safeguard the legitimate rights and interests of organisations and individuals.
 
-各谓语可共用主语「国家」。按体系功能理解，目的关系也可从「提升」开始。B 将后五项均归为体系目的，原文没有明示这一层次。防治与治理的用词也待确认。
+各谓语可共用主语「国家」。按体系功能理解，目的关系也可从「提升」开始。B 将后五项均归为体系目的，原文没有明示这一层次。定稿采用 B，以体系功能解释其目的。「防治」译作 prevention and control，区别于「治理」governance。
 
-The parallel verbs can all take the State as their subject. Reading B treats the five phrases beginning with 提升 as purposes of the system. The Chinese leaves that relationship implicit.
+The parallel verbs can all take the State as their subject. We adopted B because the five phrases describe the functions of the system. This reading treats the five phrases beginning with 提升 as purposes of the system. The Chinese leaves that relationship implicit.
