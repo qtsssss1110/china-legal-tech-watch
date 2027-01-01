@@ -43,13 +43,13 @@
 
 逐条复审无显性连接词的多谓语结构。在 troubleshooting.md 列出候选分组、语义主体、支持理由与疑点，标出首选和对译文的影响。以「非常合理、合理、尚可、不太合理、非常不合理」评价读法与文本的契合程度，允许并列及混合关系，不换算成概率。区分初评与已确认译文，逐条确认后再修改定稿。
 
-国家采取措施以实现目的时，统一用 `The State shall [means] to [end A], to [end B] and to [end C].` 建立机制、构建体系、制定规划和完善规则适用同一规则。措施在前，每项独立目的重复 to。同一目的中共用宾语的并列动词可共用 to，如 to guide and promote、to cultivate and open up。即使目的较多，也不前置、不另起一句写 The purposes of …，不用 with a view to。此规则取代此前按措施类型或句长选句式的做法。已回溯第六、七、十一、十五、十六、十七条。先确认目的关系及其起点，保留并列职责和第一条的立法目的句式。
+国家采取措施以实现目的时，统一用 `The State shall [means] to [end A], to [end B] and to [end C].` 建立机制、构建体系、制定规划和完善规则适用同一规则。措施在前，每项独立目的重复 to。同一目的中共用宾语的并列动词可共用 to，如 to guide and promote、to cultivate and open up。即使目的较多，也不前置、不另起一句写 The purposes of …，不用 with a view to。此规则取代此前按措施类型或句长选句式的做法。已回溯第七、十一、十五、十六、十七条。先确认目的关系及其起点，保留并列职责和第一条的立法目的句式。
 
 遇到形式上的读法与文义、目的、政策逻辑不一致，或英文必须在多个合理含义中作选择时，**即使当天解决也写入 troubleshooting.md**。保留版本、ID、原文、完整备选、各自依据、可能影响、最终理由、状态和返回链接。将译者判断与立法事实分开。不得仅凭政策目的消除独立职责。
 
 | 检查问题 | 已有决定 |
 |---|---|
-| 多个动词是否共享义务主体？目的关系从何处开始？ | [第五条](troubleshooting.md#c1-a5-p1)用 for strengthening … and enhancing … 说明机制职能。[第六条](troubleshooting.md#c1-a6-p1)从「完善」起列明四项目的。[第七条](troubleshooting.md#c1-a7-p1)从「提升」起写成体系目的。[第十一条](troubleshooting.md#c2-s1-a11-p1)引导和促进是制定措施的目的。逐例判断。 |
+| 多个动词是否共享义务主体？目的关系从何处开始？ | [第五条](troubleshooting.md#c1-a5-p1)用 for strengthening … and enhancing … 说明机制职能。[第六条](troubleshooting.md#c1-a6-p1)五项均可独立承接「国家」，各自明确人工智能领域，保留并列。[第七条](troubleshooting.md#c1-a7-p1)从「提升」起写成体系目的。[第十一条](troubleshooting.md#c2-s1-a11-p1)引导和促进是制定措施的目的。逐例判断。 |
 | 是否补入原文隐含的主体？ | [第八条](troubleshooting.md#c1-a8-p1)及第九条保留活动作主语。 |
 | 定语或中心词是否覆盖全部并列项？ | [第十条](troubleshooting.md#c1-a10-p1)人工智能同时限定两项教育活动。[第十三条](troubleshooting.md#c2-s1-a13-p1)基础设施只限定数据。 |
 | 精简是否改变范围？ | 第四条曾在简化中漏掉 components。检查逐项覆盖、重复谓语、等、或、和、始终等词。第七条三个 safeguard 保留排比。 |
