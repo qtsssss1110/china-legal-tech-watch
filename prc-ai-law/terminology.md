@@ -82,3 +82,7 @@
 | 15 | 场景资源 | scenario resources | 待审，地方政府英文报道有 public scenario resources | [西安市政府](https://en.xa.gov.cn/MediaCenter/News/2083130079638556674.html) |
 | 15 | 场景资源开放、配置与管理 | access to, allocation of and management of scenario resources | 待审。开放指提供使用机会，配置沿用第十二条。完整搭配为拟译 | [国办意见](https://www.cac.gov.cn/2025-11/07/c_1764240733658111.htm) |
 | 15 | 培育和开放人工智能应用场景 | cultivate and open up application scenarios for artificial intelligence | 待审。报道用 scenario cultivation and openness，动词为拟译 | [同一政策英文报道](https://english.www.gov.cn/policies/latestreleases/202511/08/content_WS690e9c3ec6d00ca5f9a076bc.html) |
+| 16 | 人才评价 | talent evaluation | 待审，地方性法规英译 | [深圳经济特区人才工作条例第36条](https://sf.sz.gov.cn/fggzywyb/content/post_8387399.html) |
+| 16 | 人才结构转型升级 | transformation and upgrading of the talent structure | 待审。国新办仅支持 talent structure，完整短语见学术用例 | [国新办](https://english.scio.gov.cn/m/pressroom/node_9007438.htm) · [教育研究论文](https://en.front-sci.com/index.php/rerr/article/download/2695/2956#page=1) |
+| 16 | 激发人才创新活力 | stimulate the creative potential of talent | 待审。十四五规划纲要第六章同题，标题用 Stimulating | [中文](https://www.miit.gov.cn/xwdt/szyw/art/2021/art_86371f315d484a36811c5c94298912fa.html) · [国家发改委英文](https://en.ndrc.gov.cn/policies/202204/P020220426647640962046.pdf#page=1) |
+| 16 | 激发人才创新活力 | unleash the innovative vitality of talent | 备选。2026年镇江科创大会同一讲话，省政府报道 | [中文](https://jszwb.jiangsu.gov.cn/art/2026/8/9/art_71797_11814174.html) · [英文](https://en.jiangsu.gov.cn/art/2026/8/12/art_54122_11816323.html) |
