@@ -4,7 +4,7 @@
 
 ## C1-A5-P1
 
-**2026-12-31 · [第五条 / Article 5](2026-12-31/confirmed/C1-A5-P1.md) · 已确认 B / B adopted**
+**2026-12-31 · [第五条 / Article 5](2026-12-31/confirmed/C1-A5-P1.md) · 已确认 C / C adopted**
 
 国家建立人工智能协调机制，加强人工智能发展、治理、安全、国际合作等工作统筹和推进落实，强化部门协同。
 
@@ -18,18 +18,18 @@ The State shall establish a coordination mechanism for artificial intelligence, 
 
 The State shall establish a coordination mechanism for artificial intelligence to strengthen overall planning and implementation in areas including the development, governance and safety of artificial intelligence and international cooperation, and to enhance interdepartmental collaboration.
 
-「统筹和推进落实」与「部门协同」都能具体说明协调机制要解决什么问题。采用 B，以 to strengthen 和 to enhance 表达两项目的。原文未明示这一关系，故保留 A 供复核。
+「统筹和推进落实」与「部门协同」都能具体说明协调机制要解决什么问题。初审采用 B，以 to strengthen 和 to enhance 表达两项目的。原文未明示这一关系，故保留 A 供复核。
 
-**Editorial decision.** The three verbs share a subject and can be read in parallel. We chose B because the last two phrases describe what the coordination mechanism is intended to achieve. The two infinitives make that interpretation explicit where the Chinese leaves it open.
+**Initial decision.** The three verbs share a subject and can be read in parallel. We chose B because the last two phrases describe what the coordination mechanism is intended to achieve. The two infinitives make that interpretation explicit where the Chinese leaves it open.
 
-### 逻辑关系复审 · 倾向 C，拟译待确认，正文仍为 B
+### 逻辑关系复审 · 已确认 C
 
 复审范围为 2026-12-31 稿第五至七条、第十至十七条。按[方法说明](methodology.md)逐条评估。下表的字母仅标识解读。
 
 | 读法 | 合理程度 | 依据与疑点 |
 |---|---|---|
 | B 建立机制以实现两个目标 | 非常合理 | 「加强」「强化」都说要改善什么。统筹落实和部门协同都与协调机制直接相关，且不必推定机制本身是行动主体。 |
-| C 后两项界定机制的职能 | 非常合理，倾向采用 | 由「人工智能协调机制」统摄两项职能，末项的协同范围也随之明确。「协调」与「协同」相互呼应。 |
+| C 后两项界定机制的职能 | 非常合理，已采用 | 由「人工智能协调机制」统摄两项职能，末项的协同范围也随之明确。「协调」与「协同」相互呼应。 |
 | A 国家承担三项并列任务 | 尚可 | 三个动词均能承接「国家」，但单读「国家强化部门协同」没有限定领域。读者需从上下文补出人工智能这一范围。 |
 | D 建立机制、加强统筹落实，共同为了强化部门协同 | 尚可 | 末项较短，可能概括目标。但部门协同也有助于统筹落实，难认定其为唯一终点。 |
 | E 通过加强统筹落实和强化协同建立机制 | 不太合理 | 两项行动有助于机制运作，却没交代如何设立机制。 |
@@ -37,7 +37,7 @@ The State shall establish a coordination mechanism for artificial intelligence t
 
 [《科学技术进步法》第十七条](https://en.npc.gov.cn.cdurl.cn/2021-12/24/c_924633.htm)用 for reviewing … and coordinating … 说明用途。[第一百零一条](https://en.npc.gov.cn.cdurl.cn/2021-12/24/c_924633_3.htm)用 and strengthens 保留并列。两例说明仅凭「建立……机制」无法确定后续关系。初评首选 B。复审时，末项的范围支持 B 和 C，机制名称与职能的呼应使 C 略占优。
 
-**C 拟译 / Proposed C**
+**C 定稿 / Adopted C**
 
 The State shall establish an artificial intelligence coordination mechanism for strengthening overall planning and implementation in areas including the development, governance and safety of artificial intelligence and international cooperation, and enhancing interdepartmental collaboration.
 
@@ -53,7 +53,7 @@ The State shall support the establishment of an ecosystem spanning all stages of
 
 ### B · 一项措施，四项目的 / One measure and four aims
 
-The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development to improve the efficiency and collaborative capacity of the artificial intelligence innovation system to promote innovation in artificial intelligence science and technology, applications and engineering, to expand the range of application scenarios for artificial intelligence and deepen its application within them, and to advance the use of artificial intelligence to enable high-quality development.
+The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development to improve the efficiency and collaborative capacity of the artificial intelligence innovation system, to promote innovation in artificial intelligence science and technology, applications and engineering, to expand the range of application scenarios for artificial intelligence and deepen its application within them, and to advance the use of artificial intelligence to enable high-quality development.
 
 ### C · 两项措施，三项目的 / Two measures and three aims
 
@@ -72,6 +72,24 @@ The revised B treats the four phrases beginning with 完善 as aims of supportin
 旧译 improve the system for efficient and collaborative innovation in artificial intelligence 将「高效协同」归于创新活动。定稿将其归于体系本身，capacity 为表达协同能力所补的词。
 
 The approved reading attributes efficiency and collaborative capacity to the innovation system as a whole. The previous wording attached both qualities to innovation itself.
+
+### 逻辑关系复审 · 待确认，正文保留 B
+
+| 读法 | 初评 | 依据与疑点 |
+|---|---|---|
+| A 五项并列 | 非常合理，首选 | 各项都有自己的人工智能语境，均能独立承接「国家」。末项「推动」也可表达独立行动。 |
+| B 一项措施、四项目的 | 合理 | 全链条生态能支撑后四项，但完善体系、促进创新和拓展场景也能反过来促成生态建设。 |
+| C 两项措施、三项目的 | 合理 | 生态和体系可共同支撑创新、应用和发展。原文未明示两项在此分组。 |
+| D 前四项并列，末项为共同目的 | 合理 | 「高质量发展」比前文更概括。仍需区分「推动」本身与「赋能」所指向的目标。 |
+| E 第一项为总任务，中间三项为手段，末项为最终目的 | 合理 | 「全链条」能统摄创新与应用，但需补出两层关系，且「支持」未必支配中间三项。 |
+| F 后四项界定生态的职能 | 不太合理 | 生态能为创新提供条件，却不像第五条的机制那样具有明确分工。 |
+| G 后四项均为自然结果 | 非常不合理 | 支持构建生态并不能保证产生这些结果。 |
+
+**D 拟译 / Proposed D**
+
+The State shall support the establishment of an ecosystem spanning all stages of artificial intelligence development, improve the efficiency and collaborative capacity of the artificial intelligence innovation system, promote innovation in artificial intelligence science and technology, applications and engineering, and expand the range of application scenarios for artificial intelligence and deepen its application within them to advance the use of artificial intelligence to enable high-quality development.
+
+D 保留 to advance，区别于旧版 B 的 thereby。A 中 to enable 仅说明人工智能的用途，不支配前四项。初评建议恢复 A，待确认。
 
 ## C1-A7-P1
 
