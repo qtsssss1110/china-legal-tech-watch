@@ -13,3 +13,52 @@
 | 生态环境 / 可持续发展 | ecological environment / sustainable development | [司法部英文网关于长江保护法的报道，引用第一条](https://en.moj.gov.cn/2020-12/28/c_577810.htm)。仅支持单项术语，未核实整句对应。 |
 
 本条 promote / advance 的区分为编辑选择。开头沿用本项目第八条。以上均非本草案的官方译文。
+
+## Articles 1–9 · 2026-12-31 · 回溯核校
+
+核校基准为 [草案第 7–8 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf)、第一至八条 confirmed 文本与第九条拟稿。中文核对忽略换页、空格及标点全半角。下列备选用语未经确认不替换正文。
+
+**同一草案的报道**　[司法部转载新华社英文稿，2026-12-30](https://en.moj.gov.cn/2026-12/30/c_1241443.htm)直接涉及第一、二、五、六、七条。它概述草案，不能据此推定立法机关认可某一英文措辞。
+
+### Article 1
+
+- 以人为本、向上向善、造福人类。上述报道采用 people-centered、used for good、benefit humanity。[世界人工智能大会双语讲话](https://yfao.yn.gov.cn/zyxw/gwyxx/202607/t20260717_3216858.html)另有 for the positive, for good and for humanity。建议讨论将 beneficial 与 interests 两处改为直接表达向善和造福。human-centred 的英式拼法与 centred 本身不构成实质差异。
+- 文化传承发展。对读[座谈会中文报道](https://www.miit.gov.cn/xwdt/szyw/art/2023/art_bf7d577815f440379f38c5065ae86333.html)和[同一座谈会英文报道](https://english.www.gov.cn/news/202308/31/content_WS64f082b5c6d0868f4e8def94.html)，有 cultural inheritance and development 先例。preservation 侧重保存，可能遗漏代际传承。
+- This Law is enacted、国家安全见[数据安全法第1、2条](https://en.spp.gov.cn/2021-06/10/c_948426.htm)。充分发挥、赋能、人类福祉的本句组合仍为编辑选择。
+
+### Article 2
+
+- 统筹发展和安全。[外交部刊载的安理会人工智能专题发言](https://www.mfa.gov.cn/mfa_eng/xw/zwbd/202405/t20240530_11365699.html)采用 balance development and security。[新华社一审报道](https://english.news.cn/20261228/4bca4c36ca1e419ea215b8d95c5b98c7/c.html)也出现 security safeguards。现稿 safety 是此前审译决定。若调整，仅限完整政策短语。
+- 自主创新、安全可控与同草案报道一致。应用牵引的 application-driven development 见[中国政府网另一篇 AI 报道](https://english.www.gov.cn/news/202604/29/content_WS69f202bcc6d00ca5f9a0ab41.html)，同草案报道用 growth。生态协同另有 ecosystem collaboration。开放共赢保留 openness and mutual benefit，避免增译 cooperation。[外商投资法第3条](https://english.www.gov.cn/services/investment/202102/24/content_WS6035aa38c6d0719374af9609.html)支持 shall adhere to。
+
+### Article 3
+
+- [网络数据安全管理条例第2条](https://en.moj.gov.cn/pdf/RegulationsonNetworkDataSecurityManagement.pdf)支持一般现在时的适用条款、legitimate rights and interests 以及 pursued。[数据安全法第2条](https://en.spp.gov.cn/2021-06/10/c_948426.htm)另用 shall apply、lawful、investigated。保留本稿对前者的选择。
+- [个人信息保护法第3条](https://en.spp.gov.cn/2021-12/29/c_948419.htm)明确境内自然人。本草案第二款只写方向，into that territory 为编辑选择，未找到完全对应的法规先例。
+
+### Article 4
+
+- 要素、组件。现稿仅有 elements。[国家广电总局 GY/T 402—2024](https://www.nrta.gov.cn/module/download/downfile.jsp?classid=0&filename=4da9d80a03994cf9a9d726524a3c05e6.pdf&showname=GYT+402-2024%E3%80%8A%E8%A7%86%E5%90%AC%E5%AA%92%E4%BD%93%E5%BE%AE%E6%9C%8D%E5%8A%A1%E6%8A%80%E6%9C%AF%E6%9E%B6%E6%9E%84%E8%A7%84%E8%8C%83%E3%80%8B.pdf#page=9)列明组件 component。建议恢复 elements and components。参考其英译，勿移植该标准中的软件定义。
+- [数字中国建设峰会英文网](https://www.digitalchina.gov.cn/2026/english/dn/202607/t20260703_5342549.htm)有 computing power、algorithms、data。[网络数据安全管理条例第62条](https://en.moj.gov.cn/pdf/RegulationsonNetworkDataSecurityManagement.pdf#page=22)用 refers to。本项目选择 means。a degree of autonomy、execution、technologies and their applications 为本稿用语，未核实整段对应。
+
+### Article 5
+
+同草案报道有 coordination mechanism；overall planning and implementation、interdepartmental collaboration 为编辑组合。目的关系另见 [审译记录](troubleshooting.md#c1-a5-p1)。
+
+### Article 6
+
+- 高效协同的创新体系。同草案报道中 efficient 和 coordinated 修饰 system。现稿修饰 innovation。建议恢复 system 为中心词，可保留 collaborative 对应协同。
+- 应用场景。[国家数据局网站标准草案，第11页](https://www.nda.gov.cn/sjj/zwgk/tzgg/0407/ff808081-9b5e8626-019d-6849498b-0dd1.pdf#page=11)将数据产品字段译为 Use Cases。[GB/Z 42759-2023](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F13C6E8055ADC65B1DF9A121E596023A)与[卫生行业标准 WS/T 914—2026](https://www.nhc.gov.cn/fzs/c100048/202612/743217dcb6954c6ca42da380a9194d7d/files/WST%20914%E2%80%942026.pdf#page=1)在人工智能领域使用 application scenarios。均属技术用语依据。全链条、工程创新、深化拓展的句式均为编辑选择。
+- 高质量发展见[“人工智能+”国际合作倡议](https://un.china-mission.gov.cn/eng/zgyw/202509/t20250924_11715960.htm)。推动在本条用 promote，在第一条和第九条用 advance。第六条可改为 advance the use of，保留 promote 对应促进。
+
+### Article 7
+
+同草案报道支持 safety risks、life cycle 及 preventing and addressing。[生态环境部 HJ/T 393—2007](https://english.mee.gov.cn/Resources/standards/others1/others3/200808/W020071127299950876300.pdf)只支持污染防治语境的 prevention and control，不能作为整句对应。防范译为 guard against 属编辑区分。合法权益同第三条。
+
+### Article 8
+
+[十九大报告双语文本](https://wsb.wuhu.gov.cn/ztzl/fyyd/7836086.html)支持 core socialist values。[司法部转载民族事务立法报道](https://en.moj.gov.cn/2026-07/02/c_1194614.htm)支持 forge a strong sense of community for the Chinese nation。[外交部对外关系法第23条](https://www.mfa.gov.cn/wjb_673085/zfxxgk_674865/zcfg/fl/202306/t20230628_11105189.shtml)支持 common values of humanity。[外交部讲话](https://www.mfa.gov.cn/mfa_eng/wjbzhd/202612/t20261229_12088173.html)有 under human control。始终来自草案。伦理原则和人类可持续发展的完整表述仍为拟译用语。
+
+### Article 9 · 补证
+
+[十九大报告双语文本](https://wsb.wuhu.gov.cn/ztzl/fyyd/7836086.html)同样使用 resource conservation 和 sustainable development。生态环境与可持续发展各自有依据；两者合为 sustainable development of the ecological environment 属项目拟译，未核实同句官方对照。注意国别拼写与实质措辞的差别。
