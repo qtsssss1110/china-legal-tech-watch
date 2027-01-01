@@ -72,3 +72,12 @@
 - 网络法治宣传教育 — 国务院新闻办公室《新时代的中国网络法治建设》第五部分首句（[中文](https://la.china-embassy.gov.cn/gdxw/202408/t20240819_11475938.htm) · [英文](https://english.scio.gov.cn/whitepapers/2023-03/16/content_85172148_7.htm)）采用 spreading knowledge of the rule of law in cyberspace。可类推使用 the rule of law in the field of artificial intelligence，但未核实「人工智能法治宣传教育」的直接对译。见[第十条审译记录](troubleshooting.md#c1-a10-p1)。
 
 定稿将「人工智能」理解为两项共同的限定语，第二项采用 the promotion of public understanding of the rule of law in the field of artificial intelligence。此为参考白皮书后的项目译法。
+
+## Article 11 · 2026-12-31 · 已确认
+
+重大发展战略 / major development strategies；应用推广 / wider application；产业发展 / industrial development。均为项目用语。[新华社一审报道](https://en.moj.gov.cn/2026-12/30/c_1241443.htm)有 expanding applications 和 promoting industrial growth 等相关表述。参见[目的关系](troubleshooting.md#c2-s1-a11-p1)。
+
+## Article 12 · 2026-12-31 · 审译中
+
+- 关键核心技术攻关 / efforts to achieve breakthroughs in key and core technologies，参照[中国政府网工业报道](https://english.www.gov.cn/news/202501/21/content_WS678f86dec6d0868f4e8ef07c.html)。
+- 科技成果转化 / translating scientific and technological achievements into practical applications，参照[国新办英文发布会](https://english.scio.gov.cn/m/pressroom/node_8021725.html)。
