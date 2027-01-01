@@ -192,7 +192,7 @@ The State shall support the dissemination and popularisation of knowledge about 
 
 ## C2-S1-A11-P1
 
-**2026-12-31 · [第十一条 / Article 11](2026-12-31/confirmed/C2-S1-A11-P1.md) · 已确认 B / B adopted**
+**2026-12-31 · [第十一条 / Article 11](2026-12-31/confirmed/C2-S1-A11-P1.md) · 已确认保留 to guide and promote / Infinitive retained**
 
 国家根据重大发展战略和人工智能发展需要，制定人工智能发展相关规划和政策措施，引导和促进人工智能科技创新、应用推广和产业发展。
 
@@ -204,11 +204,11 @@ The State shall, in accordance with major development strategies and the needs o
 
 The State shall, in accordance with major development strategies and the needs of artificial intelligence development, formulate relevant plans and policy measures to guide and promote scientific and technological innovation, wider application and industrial development in the field of artificial intelligence.
 
-「制定」与「引导和促进」可共用主语。定稿将后者理解为制定规划和政策措施的目的，末尾的领域限定语适用于三项并列内容。
+「制定」与「引导和促进」可共用主语。不定式既可说明制定的目的，也可说明规划和政策措施的预期功能，末尾的领域限定语适用于三项并列内容。
 
-The infinitive identifies the purpose of the plans and policy measures. The final reference to artificial intelligence qualifies all three objects of “guide and promote”.
+The infinitive accommodates both the purpose of formulating the plans and measures and their intended function. The final reference to artificial intelligence qualifies all three objects of “guide and promote”.
 
-### 第十一条逻辑关系复审 · C 评级最高，译文待确认，现行 B 不变
+### 第十一条逻辑关系复审 · C 评级最高，确认保留 B 的措辞以兼容两种读法
 
 「根据重大发展战略和人工智能发展需要」交代依据。「引导和促进」共用三个宾语。复审聚焦它与「制定」的关系。
 
@@ -220,9 +220,32 @@ The infinitive identifies the purpose of the plans and policy measures. The fina
 | D 通过制定规划和政策措施来引导和促进 | 尚可 | 与 B 的手段和目标方向一致，但 by formulating 将引导和促进置于 shall 之下，改变了义务重心。 |
 | E 已产生的效果 | 不太合理 | 制定规划未必已产生促进效果，thereby 容易过度断言。 |
 
-**C 拟译 / Proposed C**
+**C 对照译文，未采用 / Alternative C**
 
 The State shall, in accordance with major development strategies and the needs of artificial intelligence development, formulate relevant plans and policy measures that guide and promote scientific and technological innovation, wider application and industrial development in the field of artificial intelligence.
+
+## C2-S1-A12-P1
+
+**2026-12-31 · [第十二条 / Article 12](2026-12-31/confirmed/C2-S1-A12-P1.md) · 逻辑关系初评待确认，正文不变**
+
+国家加强人工智能基础研究系统布局，支持开展人工智能基础理论研究和前沿技术、关键核心技术攻关，鼓励开展多路径技术探索，支持人工智能与各学科交叉融合创新，推动原始创新，加强知识产权保护，引导优化科研项目布局和资源配置，促进科技成果转化。
+
+### A · 八项并列 / Current text
+
+The State shall strengthen the systematic layout of basic research in artificial intelligence, support research into its fundamental theories and efforts to achieve breakthroughs in frontier technologies and key and core technologies, and encourage the exploration of multiple technological pathways. It shall support interdisciplinary innovation integrating artificial intelligence with other disciplines, advance original innovation, strengthen intellectual property protection, guide the optimisation of the layout of scientific research projects and the allocation of resources, and promote the translation of scientific and technological achievements into practical applications.
+
+按原文顺序计八项，「支持开展」及其两个宾语合计一项。现译在第三项后分句，两句均以 shall 统领并列任务。
+
+| 读法 | 初评 | 依据与疑点 |
+|---|---|---|
+| A 八项并列 | 非常合理，首选 | 「加强」「支持」各自再次出现，可见国家反复作为行动主体。「推动」「促进」也能独立成项。 |
+| B 前四项以推动原始创新为目的，第六、七项以促进成果转化为目的 | 合理 | 两组均以概括性目标收尾。知识产权保护与科研资源配置也服务于基础研究，分组会收窄其独立性。 |
+| C 仅第四与第五、第七与第八项分别构成手段和目的 | 尚可 | 两处相邻且语义相关，但无法仅凭相邻排除更早的措施。 |
+| D 前七项共同为了促进科技成果转化 | 不太合理 | 会把基础研究和原始创新全部置于成果转化目标之下。 |
+
+### B · 两组目的 / Alternative
+
+The State shall strengthen the systematic layout of basic research in artificial intelligence, support research into its fundamental theories and efforts to achieve breakthroughs in frontier technologies and key and core technologies, encourage the exploration of multiple technological pathways, and support interdisciplinary innovation integrating artificial intelligence with other disciplines to advance original innovation. It shall strengthen intellectual property protection and guide the optimisation of the layout of scientific research projects and the allocation of resources to promote the translation of scientific and technological achievements into practical applications.
 
 ## C2-S1-A13-P1
 
