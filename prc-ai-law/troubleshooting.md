@@ -93,7 +93,7 @@ D 保留 to advance，区别于旧版 B 的 thereby。A 中 to enable 仅说明�
 
 ## C1-A7-P1
 
-**2026-12-31 · [第七条 / Article 7](2026-12-31/confirmed/C1-A7-P1.md) · 已确认 B / B adopted**
+**2026-12-31 · [第七条 / Article 7](2026-12-31/confirmed/C1-A7-P1.md) · 已确认 C 修订版 / Revised C adopted**
 
 国家支持构建覆盖人工智能全生命周期的安全风险防治体系，提升人工智能安全可控能力水平，有效防范人工智能安全风险，维护经济社会秩序，维护国家利益、社会公共利益，维护组织、个人合法权益。
 
@@ -105,17 +105,17 @@ The State shall support the establishment of a prevention and control system for
 
 The State shall support the establishment of a prevention and control system for safety risks throughout the life cycle of artificial intelligence to enhance the capacity to ensure the safety and controllability of artificial intelligence, to guard effectively against safety risks arising from artificial intelligence, to safeguard economic and social order, to safeguard national interests and the public interest, and to safeguard the legitimate rights and interests of organisations and individuals.
 
-各谓语可共用主语「国家」。按体系功能理解，目的关系也可从「提升」开始。B 将后五项均理解为支持构建体系的目的，旧译另起一句列出，现以五个后置不定式表达，原文没有明示这一层次。定稿采用 B，以体系功能解释其目的。「防治」译作 prevention and control，区别于「治理」governance。
+各谓语可共用主语「国家」。按体系功能理解，目的关系也可从「提升」开始。B 将后五项均理解为支持构建体系的目的，旧译另起一句列出，现以五个后置不定式表达，原文没有明示这一层次。原定稿采用 B，以体系功能解释其目的。「防治」译作 prevention and control，区别于「治理」governance。
 
-The parallel verbs can all take the State as their subject. We adopted B because the five phrases describe the functions of the system. This reading treats the five phrases beginning with 提升 as aims of supporting the establishment of the system. The Chinese leaves that relationship implicit.
+The parallel verbs can all take the State as their subject. We initially adopted B because the five phrases describe the functions of the system. This reading treats the five phrases beginning with 提升 as aims of supporting the establishment of the system. The Chinese leaves that relationship implicit.
 
-### 逻辑关系复审 · 初评待确认，正文仍为 B
+### 逻辑关系复审 · 已确认 C 修订版
 
 | 读法 | 初评 | 依据与疑点 |
 |---|---|---|
 | A 六项并列 | 尚可 | 均能承接「国家」，但末三项缺少人工智能领域限定，须从前文补足。 |
-| B 支持构建体系，后列五项目的 | 非常合理，首选译法 | 五项可共同说明为何支持构建体系。保留三个「维护」的并列，不强定前两项与后三项的从属关系。 |
-| C 两项直接目的，三项最终目的 | 非常合理，首选语义分析 | 从「维护」起，宾语由人工智能能力与风险转为受保护的秩序、利益和权益。可解释政策层次，原文未明说后三项只从属于前两项。 |
+| B 支持构建体系，后列五项目的 | 非常合理，原译 | 五项可共同说明为何支持构建体系。保留三个「维护」的并列，不强定前两项与后三项的从属关系。 |
+| C 两项直接目的，三项最终目的 | 非常合理，已采用 | 从「维护」起，宾语由人工智能能力与风险转为受保护的秩序、利益和权益。可解释政策层次，原文未明说后三项只从属于前两项。 |
 | D 后五项均为体系职能 | 合理 | 防范风险与体系职能直接对应。维护各类利益更接近整体政策目标。 |
 | E 前三项并列，后三项为共同目的 | 合理 | 前三项均明示人工智能，但「防治体系」与「防范风险」的紧密联系支持从更早处读出目的。 |
 | F 后五项均为构建体系的手段 | 不太合理 | 维护权益难以说明体系如何建成。 |
@@ -127,11 +127,11 @@ The State shall support the establishment of a prevention and control system for
 
 C 中 ultimate 是译者补出的层次，供比较。B 可容纳 C 的理解。
 
-**C 修订拟译 / Revised C · 待确认**
+**C 修订定稿 / Revised C adopted**
 
 The State shall support the establishment of a prevention and control system for safety risks throughout the life cycle of artificial intelligence to enhance the capacity to ensure the safety and controllability of artificial intelligence and to guard effectively against safety risks arising from artificial intelligence, so as to safeguard economic and social order, safeguard national interests and the public interest, and safeguard the legitimate rights and interests of organisations and individuals.
 
-[《科学技术进步法》第三十九条原文](https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/flfg/202201/t20220118_179043.html)末项「提高企业技术创新能力」在[全国人大英译](https://en.npc.gov.cn.cdurl.cn/2021-12/24/c_924633.htm)中用 so as to improve 承接两项 by 短语。[《工会法》第二十八条英译](https://en.npc.gov.cn.cdurl.cn/2021-12/24/c_791373_2.htm)也用 so as to help restore 引出「尽快恢复……」。两例支持补出目的关系，均非本条两层目的的完整模板。拟译将三个 safeguard 共置于 so as to 之下，保留「维护」的重复，不加 ultimate。
+[《科学技术进步法》第三十九条原文](https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/flfg/202201/t20220118_179043.html)末项「提高企业技术创新能力」在[全国人大英译](https://en.npc.gov.cn.cdurl.cn/2021-12/24/c_924633.htm)中用 so as to improve 承接两项 by 短语。[《工会法》第二十八条英译](https://en.npc.gov.cn.cdurl.cn/2021-12/24/c_791373_2.htm)也用 so as to help restore 引出「尽快恢复……」。两例支持补出目的关系，均非本条两层目的的完整模板。定稿将三个 safeguard 共置于 so as to 之下，保留「维护」的重复，不加 ultimate。
 
 ## C1-A8-P1
 
@@ -168,6 +168,23 @@ The State shall support the dissemination and popularisation of knowledge about 
 两项活动并列。「人工智能」仅出现一次，语法上可将「法治宣传教育」独立理解。后文聚焦人工智能素养和人工智能治理，支持将人工智能理解为两项共同的领域限定。B 在英文中明示该语境，参照[术语库](terminology.md)所引网络法治白皮书的句式。该先例可支持措辞，不能解决本条的修饰范围。
 
 Both readings coordinate two activities. B makes the shared subject matter explicit because the rest of the provision concerns AI literacy and participation in AI governance. The white paper supports the English construction only.
+
+### 第十条逻辑关系复审 · 待确认
+
+沿用两项宣传教育共用「人工智能」这一限定的 B 精简版。以下编号只讨论「支持」「提高」「推动」的关系。[现行正文](2026-12-31/confirmed/C1-A10-P1.md)
+
+| 读法 | 初评 | 理由与疑点 |
+|---|---|---|
+| 1 三项并列（现行） | 非常合理 | 三项各有明确的人工智能语境。提高素养还可通过其他方式实现。 |
+| 2 支持宣传教育以提高素养，另行推动共同参与 | 非常合理，略倾向 | 宣传普及与素养直接相连。「推动」引入明确的参与者清单，转向发展和治理，适宜保留为独立任务。 |
+| 3 提高素养和推动参与都是宣传教育的目的 | 合理 | 教育可促进参与，但对部门、行业组织等的动员未必依赖宣传教育。 |
+| 4 通过教育提高素养，进而推动参与 | 尚可 | 对个人较自然，但把组织参与也系于全社会素养，推断较多。 |
+| 5 支持宣传教育、提高素养，共同为了推动参与 | 尚可 | 素养有助于参与，原文未说明其主要指向就是参与。 |
+| 6 后两项均为既成结果 | 非常不合理 | 「推动」仍表示行动，未保证参与已经实现。 |
+
+**方案 2 拟译**
+
+The State shall support the dissemination and popularisation of knowledge about artificial intelligence and the promotion of public understanding of the rule of law in the field of artificial intelligence to enhance artificial intelligence literacy throughout society. It shall advance the joint participation of relevant departments, industry organisations, research institutions, enterprises, public institutions, individuals and others in the development and governance of artificial intelligence.
 
 ## C2-S1-A11-P1
 
