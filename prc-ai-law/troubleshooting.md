@@ -81,3 +81,21 @@ Artificial intelligence activities shall be conducted in accordance with ethical
 「尊重」「确保」由行为主体承接较自然，但原文没有明列义务主体。采用 B，以活动为主语，保留原文对活动开展方式的规定。第九条开头相同，可沿用这套句式。
 
 An actor reads naturally with “respect” and “ensure”. We chose B to preserve the focus on how activities are conducted without naming a class of duty holders that the Chinese leaves implicit.
+
+## C1-A10-P1
+
+**2026-12-31 · [第十条 / Article 10](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=2) · 待审 / Open**
+
+国家支持开展人工智能知识宣传普及和法治宣传教育，提高全社会人工智能素养，推动有关部门、行业组织、科研机构、企业事业单位、个人等共同参与人工智能发展和治理工作。
+
+### A · 仅限定第一项 / Narrow scope
+
+The State shall support efforts to disseminate knowledge about artificial intelligence and make it accessible to the public, as well as efforts to raise public awareness of and provide education on the rule of law. It shall enhance artificial intelligence literacy throughout society and advance the joint participation of relevant departments, industry organisations, research institutions, enterprises, public institutions, individuals and others in the development and governance of artificial intelligence.
+
+### B · 同时限定两项 / Shared modifier
+
+The State shall support efforts to disseminate knowledge about artificial intelligence and make it accessible to the public, as well as efforts to raise public awareness of and provide education on the rule of law in the field of artificial intelligence. It shall enhance artificial intelligence literacy throughout society and advance the joint participation of relevant departments, industry organisations, research institutions, enterprises, public institutions, individuals and others in the development and governance of artificial intelligence.
+
+两项活动并列。「人工智能」仅出现一次，语法上可将「法治宣传教育」独立理解。后文聚焦人工智能素养和人工智能治理，支持将人工智能理解为两项共同的领域限定。B 在英文中明示该语境，参照[术语库](terminology.md)所引网络法治白皮书的句式。该先例可支持措辞，不能解决本条的修饰范围。
+
+Both readings coordinate two activities. B makes the shared subject matter explicit because the rest of the provision concerns AI literacy and participation in AI governance. The white paper supports the English construction only.
