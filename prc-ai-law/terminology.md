@@ -1,5 +1,7 @@
 # Terminology and translation precedents
 
+核验时优先对读同一文件、同一条款或同一事件的中英文原句，注明范围与出处。无法直接对应时区分同领域用例、跨领域用例和项目拟译。
+
 本表记录用语依据。优先查找相同语境的法律法规中英对照，其次查政府双语文件，再参考政府网站刊载的英文报道。注明原文差异和编辑判断。未找到对应先例时标为拟译。政府网站刊载不代表译文具有法律效力。
 
 ## Article 9 · 2026-12-31 · 已确认
@@ -77,9 +79,15 @@
 
 重大发展战略 / major development strategies；应用推广 / wider application；产业发展 / industrial development。均为项目用语。[新华社一审报道](https://en.moj.gov.cn/2026-12/30/c_1241443.htm)有 expanding applications 和 promoting industrial growth 等相关表述。参见[目的关系](troubleshooting.md#c2-s1-a11-p1)。
 
-## Article 12 · 2026-12-31 · 审译中
+## Article 12 · 2026-12-31 · 已确认
 
 - 关键核心技术攻关 / efforts to achieve breakthroughs in key and core technologies，参照[中国政府网工业报道](https://english.www.gov.cn/news/202501/21/content_WS678f86dec6d0868f4e8ef07c.html)。
 - 科技成果转化 / translating scientific and technological achievements into practical applications，参照[国新办英文发布会](https://english.scio.gov.cn/m/pressroom/node_8021725.html)。
 - 基础研究系统布局 / systematic layout of basic research。2026 年 4 月 30 日加强基础研究座谈会报道（[中文](https://www.cac.gov.cn/2026-04/30/c_1779289288849028.htm) · [英文](https://english.www.gov.cn/news/202604/30/content_WS69f2fcbbc6d00ca5f9a0ab7f.html)）将统筹谋划和系统布局分别译为 overall planning 和 systematic layout。[国新办十五五规划纲要草案吹风会](https://english.scio.gov.cn/pressroom/2026-03/27/content_118409291_10.html)也用 layout。[另一场发布会](https://english.scio.gov.cn/m/pressroom/node_9017687.html)有 systematic planning in basic research。均为政策语境。
-- 科研项目布局 / layout of scientific research projects。见[中美科学基金项目对比分析的双语摘要](https://journals.istic.ac.cn/qqkjjjlw/ch/reader/view_abstract.aspx?file_no=202106009)，属学术用例，未核实同词组的法规英译。两处用词均待确认。
+- 科研项目布局 / layout of scientific research projects。见[中美科学基金项目对比分析的双语摘要](https://journals.istic.ac.cn/qqkjjjlw/ch/reader/view_abstract.aspx?file_no=202106009)，属学术用例，未核实同词组的法规英译。两处均已确认采用 layout。
+
+## Article 13 · 2026-12-31 · 审译中
+
+- 算力资源 / computing resources；算力基础设施 / computing power infrastructure。[国新办英文发布会](https://english.scio.gov.cn/pressroom/node_8021725_3.html)对基础设施用 layout，对资源分布也用 distribution。本项目两处布局拟沿用 layout。
+- 社会力量参与 / participation of social forces。[《习近平谈治国理政》第三卷双语词汇](https://wsb.wuhu.gov.cn/ztzl/fyyd/8376949.html)出自扶贫语境，属于跨领域先例。拟译 support and guide the participation of social forces。
+- 绿色低碳沿用第九条。普惠易用及安全可信的组合译法待审。
