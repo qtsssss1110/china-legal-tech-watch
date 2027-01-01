@@ -127,6 +127,12 @@ The State shall support the establishment of a prevention and control system for
 
 C 中 ultimate 是译者补出的层次，供比较。B 可容纳 C 的理解。
 
+**C 修订拟译 / Revised C · 待确认**
+
+The State shall support the establishment of a prevention and control system for safety risks throughout the life cycle of artificial intelligence to enhance the capacity to ensure the safety and controllability of artificial intelligence and to guard effectively against safety risks arising from artificial intelligence, so as to safeguard economic and social order, safeguard national interests and the public interest, and safeguard the legitimate rights and interests of organisations and individuals.
+
+[《科学技术进步法》第三十九条原文](https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/flfg/202201/t20220118_179043.html)末项「提高企业技术创新能力」在[全国人大英译](https://en.npc.gov.cn.cdurl.cn/2021-12/24/c_924633.htm)中用 so as to improve 承接两项 by 短语。[《工会法》第二十八条英译](https://en.npc.gov.cn.cdurl.cn/2021-12/24/c_791373_2.htm)也用 so as to help restore 引出「尽快恢复……」。两例支持补出目的关系，均非本条两层目的的完整模板。拟译将三个 safeguard 共置于 so as to 之下，保留「维护」的重复，不加 ultimate。
+
 ## C1-A8-P1
 
 **2026-12-31 · [第八条 / Article 8](2026-12-31/confirmed/C1-A8-P1.md) · 已确认 B / B adopted**
