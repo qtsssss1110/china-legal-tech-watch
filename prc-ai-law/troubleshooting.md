@@ -269,22 +269,24 @@ The State shall guide the optimisation of the nationwide layout of computing res
 A 将四项都读作基础设施。B 保留原文的「水资源」和「网络」作为独立对象，容许考虑水资源禀赋及供应条件。原文没有逐项重复「基础设施」，也未明示仅指数据基础设施。定稿采用 B，未把它视为唯一可能的解释。
 
 Reading A makes infrastructure the head of all four terms. B leaves water resources and networks as independent objects. It preserves the possibility that water availability itself matters to the siting of computing resources. This is an editorial choice about scope.
-### 第十三条逻辑关系复审 · 初评待确认
+### 第十三条逻辑关系复审 · 已确认方案 2（3＋2）
 
 以下按五个谓语组编号，保留前述 B 对「基础设施」的修饰范围判断。
 
 | 读法 | 初评 | 理由与疑点 |
 |---|---|---|
-| 1 五项并列（现行） | 非常合理，首选 | 「其」回指算力资源，不决定谓语层级。提升供给水平和使用效能、推动形成服务体系均可独立成项。 |
-| 2 前三项共同指向后两项目的 | 非常合理 | 布局和参与机制是具体措施，供给、使用和服务体系体现政策目标。 |
+| 1 五项并列（旧译） | 非常合理 | 「其」回指算力资源，不决定谓语层级。提升供给水平和使用效能、推动形成服务体系均可独立成项。 |
+| 2 前三项共同指向后两项目的 | 非常合理，已采用 | 布局和参与机制是具体措施，供给、使用和服务体系体现政策目标。 |
 | 3 前四项以第五项为共同目的 | 合理 | 服务体系能统摄供给和使用，但不能据此断定前四项只有这一指向。 |
 | 4 前三项指向第四项，再指向第五项 | 尚可 | 提升供给和使用效能并不直接解释安全可信等全部属性。 |
 | 5 第一项统摄后四项 | 不太合理 | 协同布局可视为优化布局的具体内容，运营参与和服务体系则超出空间布局。 |
 | 6 前两项并列，第三项独自指向后两项 | 尚可 | 相邻关系支持这种读法，但布局同样影响供给水平和使用效能。 |
 
-**方案 2 对照稿**
+**方案 2 定稿**
 
-The State shall guide the optimisation of the nationwide layout of computing resources, advance their coordinated layout with energy, water resources, networks and data infrastructure, and support and guide the participation of social forces in the construction and operation of computing power infrastructure to enhance the supply and utilisation efficiency of computing power and to advance the establishment of a computing power service system that is widely accessible and easy to use, green and low-carbon, safe and trustworthy.
+The State shall guide the optimisation of the nationwide layout of computing resources, advance their coordinated layout with energy, water resources, networks and data infrastructure, and support and guide the participation of social forces in the construction and operation of computing power infrastructure, to enhance the supply and utilisation efficiency of computing power and to advance the establishment of a computing power service system that is widely accessible and easy to use, green and low-carbon, safe and trustworthy.
+
+参照[《科学技术进步法》第九十九条英译](https://en.npc.gov.cn.cdurl.cn/2021-12/24/c_924633_3.htm)，在共同目的的不定式前加逗号。该条为两项措施、一个目的，本条为三项措施、两个目的。逗号提示 to enhance 和 to advance 共同修饰前三项，不能完全排除就近理解。
 
 ## C2-S1-A15-P1
 
