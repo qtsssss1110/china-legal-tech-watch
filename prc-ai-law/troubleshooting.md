@@ -161,7 +161,7 @@ To cultivate and open up application scenarios for artificial intelligence, the 
 
 ## C2-S1-A16-P1
 
-**2026-12-31 · [第十六条，第 9–10 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=3) · 采用目的关系，全文待确认 / Purpose reading selected, wording pending**
+**2026-12-31 · [第十六条，第 9–10 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=3) · [已确认 B / B adopted](2026-12-31/confirmed/C2-S1-A16-P1.md)**
 
 国家推动建立与人工智能发展相适应的教育理论和实践体系，将人工智能知识、技能和素养纳入国民基础教育与职业培训体系，支持人工智能技能培训，完善人才评价标准，推动人才结构转型升级，激发人才创新活力。
 
@@ -176,3 +176,21 @@ The State shall advance the establishment of a system of educational theory and 
 各谓语可以共用「国家」作主语。按审译选择，从「将……纳入」起的五项说明建立教育理论和实践体系的目的，参照第七条。this system 回指首句的体系。纳入对象为知识、技能和素养，接纳它们的是国民基础教育与职业培训体系。原文未直接标明目的关系。
 
 Reading B makes the policy rationale explicit. The first system supplies the frame for the five aims. The second is the destination named in the first aim.
+
+## C2-S1-A17-P1
+
+**2026-12-31 · [第十七条，第 10 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=4) · 待审 / Open**
+
+国家支持构建适应人工智能全生命周期融资需求的金融服务体系，发挥多层次资本市场作用，吸引社会资本有序参与。
+
+### A · 三项并列 / Parallel actions
+
+The State shall support the establishment of a financial services system that meets the financing needs of artificial intelligence throughout its life cycle, make use of the multilevel capital market and attract non-governmental investment in an orderly manner.
+
+### B · 末句表目的 / Purpose of using the capital market
+
+The State shall support the establishment of a financial services system that meets the financing needs of artificial intelligence throughout its life cycle. It shall make use of the multilevel capital market to attract non-governmental investment in an orderly manner.
+
+A 让三个动词共用国家作主语。B 将吸引资本理解为发挥资本市场作用的目的。两版均以 investment 表达资本参与，in an orderly manner 的位置可能使其修饰吸引行为，仍需审议。
+
+The final phrase may describe a third action or explain why the State makes use of the capital market.
