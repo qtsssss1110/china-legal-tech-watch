@@ -58,11 +58,11 @@ The State shall support the establishment of a prevention and control system for
 
 ### B · 体系的目的 / Purposes of the system
 
-The State shall support the establishment of a prevention and control system for safety risks throughout the life cycle of artificial intelligence. The purposes of the system are to enhance the capacity to ensure the safety and controllability of artificial intelligence, to guard effectively against safety risks arising from artificial intelligence, to safeguard economic and social order, to safeguard national interests and the public interest, and to safeguard the legitimate rights and interests of organisations and individuals.
+The State shall support the establishment of a prevention and control system for safety risks throughout the life cycle of artificial intelligence to enhance the capacity to ensure the safety and controllability of artificial intelligence, to guard effectively against safety risks arising from artificial intelligence, to safeguard economic and social order, to safeguard national interests and the public interest, and to safeguard the legitimate rights and interests of organisations and individuals.
 
-各谓语可共用主语「国家」。按体系功能理解，目的关系也可从「提升」开始。B 将后五项均归为体系目的，原文没有明示这一层次。定稿采用 B，以体系功能解释其目的。「防治」译作 prevention and control，区别于「治理」governance。
+各谓语可共用主语「国家」。按体系功能理解，目的关系也可从「提升」开始。B 将后五项均理解为支持构建体系的目的，旧译另起一句列出，现以五个后置不定式表达，原文没有明示这一层次。定稿采用 B，以体系功能解释其目的。「防治」译作 prevention and control，区别于「治理」governance。
 
-The parallel verbs can all take the State as their subject. We adopted B because the five phrases describe the functions of the system. This reading treats the five phrases beginning with 提升 as purposes of the system. The Chinese leaves that relationship implicit.
+The parallel verbs can all take the State as their subject. We adopted B because the five phrases describe the functions of the system. This reading treats the five phrases beginning with 提升 as aims of supporting the establishment of the system. The Chinese leaves that relationship implicit.
 
 ## C1-A8-P1
 
@@ -155,9 +155,9 @@ The State can open up application scenarios directly. Reading B instead presents
 
 **B 修订稿 / Revised B**
 
-To cultivate and open up application scenarios for artificial intelligence, the State shall support the improvement of rules governing the opening up, allocation and management of scenario resources.
+The State shall support the improvement of rules governing the opening up, allocation and management of scenario resources to cultivate and open up application scenarios for artificial intelligence.
 
-目的短语前置，使其修饰国家支持完善规则这一整体行动。opening up 与 open up 对应原文两处「开放」，定稿沿用第六条 application scenarios。
+旧稿将目的前置以避免就近修饰。现将 to cultivate and open up 后置，仍指国家支持完善规则这一整体行动的目的。opening up 与 open up 对应原文两处「开放」，定稿沿用第六条 application scenarios。
 
 ## C2-S1-A16-P1
 
@@ -171,9 +171,9 @@ The State shall advance the establishment of a system of educational theory and 
 
 ### B · 体系的五项目的 / Five purposes
 
-The State shall advance the establishment of a system of educational theory and practice that meets the needs of artificial intelligence development. The purposes of this system are to incorporate knowledge, skills and literacy in artificial intelligence into the national system of basic education and vocational training, to support training in artificial intelligence skills, to improve talent evaluation standards, to advance the transformation and upgrading of the talent structure, and to unleash the innovative vitality of talent.
+The State shall advance the establishment of a system of educational theory and practice that meets the needs of artificial intelligence development to incorporate knowledge, skills and literacy in artificial intelligence into the national system of basic education and vocational training, to support training in artificial intelligence skills, to improve talent evaluation standards, to advance the transformation and upgrading of the talent structure, and to unleash the innovative vitality of talent.
 
-各谓语可以共用「国家」作主语。按审译选择，从「将……纳入」起的五项说明建立教育理论和实践体系的目的，参照第七条。this system 回指首句的体系。纳入对象为知识、技能和素养，接纳它们的是国民基础教育与职业培训体系。原文未直接标明目的关系。
+各谓语可以共用「国家」作主语。按审译选择，从「将……纳入」起的五项说明建立教育理论和实践体系的目的，参照第七条。旧稿另起一句以 this system 回指体系，现将五项目的直接接在措施之后。纳入对象为知识、技能和素养，接纳它们的是国民基础教育与职业培训体系。原文未直接标明目的关系。
 
 Reading B makes the policy rationale explicit. The first system supplies the frame for the five aims. The second is the destination named in the first aim.
 
@@ -197,8 +197,8 @@ The final phrase may describe a third action or explain why the State makes use 
 
 ### C · 建立体系的两项目的 / Two purposes of the system
 
-The State shall support the establishment of a financial services system that meets the financing needs of artificial intelligence throughout its life cycle. The purposes of this system are to harness the multilevel capital market and to attract non-governmental investment in an orderly manner.
+The State shall support the establishment of a financial services system that meets the financing needs of artificial intelligence throughout its life cycle to harness the multilevel capital market and to attract non-governmental investment in an orderly manner.
 
-原稿用 with a view to。现沿用第十六条的 The purposes of this system are to … and to …，分别列明两项目的。「发挥」和「吸引」一起说明支持构建金融服务体系的目的。这是审译选择，中文没有明示目的关系。
+原稿用 with a view to。曾与第十六条一样另起一句列明目的。现统一后置，用 to harness … and to attract …。「发挥」和「吸引」一起说明支持构建金融服务体系的目的。这是审译选择，中文没有明示目的关系。
 
 Both harnessing the capital market and attracting investment explain why the State supports establishing the financial services system.
