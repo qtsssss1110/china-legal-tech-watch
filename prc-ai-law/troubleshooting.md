@@ -22,20 +22,24 @@ The State shall establish a coordination mechanism for artificial intelligence t
 
 **Editorial decision.** The three verbs share a subject and can be read in parallel. We chose B because the last two phrases describe what the coordination mechanism is intended to achieve. The two infinitives make that interpretation explicit where the Chinese leaves it open.
 
-### 逻辑关系复审 · 初评待确认，现行 B 不变
+### 逻辑关系复审 · 倾向 C，拟译待确认，正文仍为 B
 
 复审范围为 2026-12-31 稿第五至七条、第十至十七条。按[方法说明](methodology.md)逐条评估。下表的字母仅标识解读。
 
 | 读法 | 合理程度 | 依据与疑点 |
 |---|---|---|
-| B 建立机制以实现两个目标 | 非常合理，首选 | 「加强」「强化」都说要改善什么。统筹落实和部门协同都与协调机制直接相关，且不必推定机制本身是行动主体。 |
-| C 后两项界定机制的职能 | 合理 | 「统筹和推进落实」可作职能解。「强化部门协同」更像预期改善，原文未说由该机制负责。用途与目的可以重叠。 |
-| A 国家承担三项并列任务 | 合理 | 三个动词都能承接「国家」。这一读法保留各项独立性，但没有明示后两项与机制的联系。 |
+| B 建立机制以实现两个目标 | 非常合理 | 「加强」「强化」都说要改善什么。统筹落实和部门协同都与协调机制直接相关，且不必推定机制本身是行动主体。 |
+| C 后两项界定机制的职能 | 非常合理，倾向采用 | 由「人工智能协调机制」统摄两项职能，末项的协同范围也随之明确。「协调」与「协同」相互呼应。 |
+| A 国家承担三项并列任务 | 尚可 | 三个动词均能承接「国家」，但单读「国家强化部门协同」没有限定领域。读者需从上下文补出人工智能这一范围。 |
 | D 建立机制、加强统筹落实，共同为了强化部门协同 | 尚可 | 末项较短，可能概括目标。但部门协同也有助于统筹落实，难认定其为唯一终点。 |
 | E 通过加强统筹落实和强化协同建立机制 | 不太合理 | 两项行动有助于机制运作，却没交代如何设立机制。 |
 | F 建立机制即产生两项结果 | 非常不合理 | 原文没有断言机制一经建立就能带来改善。 |
 
-[《科学技术进步法》第十七条](https://en.npc.gov.cn.cdurl.cn/2021-12/24/c_924633.htm)用 for reviewing … and coordinating … 说明用途。[第一百零一条](https://en.npc.gov.cn.cdurl.cn/2021-12/24/c_924633_3.htm)用 and strengthens 保留并列。两例说明仅凭「建立……机制」无法确定后续关系。初评保留 B 的 to strengthen … and to enhance …。
+[《科学技术进步法》第十七条](https://en.npc.gov.cn.cdurl.cn/2021-12/24/c_924633.htm)用 for reviewing … and coordinating … 说明用途。[第一百零一条](https://en.npc.gov.cn.cdurl.cn/2021-12/24/c_924633_3.htm)用 and strengthens 保留并列。两例说明仅凭「建立……机制」无法确定后续关系。初评首选 B。复审时，末项的范围支持 B 和 C，机制名称与职能的呼应使 C 略占优。
+
+**C 拟译 / Proposed C**
+
+The State shall establish an artificial intelligence coordination mechanism for strengthening overall planning and implementation in areas including the development, governance and safety of artificial intelligence and international cooperation, and enhancing interdepartmental collaboration.
 
 ## C1-A6-P1
 
