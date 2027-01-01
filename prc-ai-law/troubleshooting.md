@@ -208,17 +208,21 @@ The State shall, in accordance with major development strategies and the needs o
 
 The infinitive identifies the purpose of the plans and policy measures. The final reference to artificial intelligence qualifies all three objects of “guide and promote”.
 
-### 第十一条逻辑关系复审 · 初评待确认，保留现行 B
+### 第十一条逻辑关系复审 · C 评级最高，译文待确认，现行 B 不变
 
 「根据重大发展战略和人工智能发展需要」交代依据。「引导和促进」共用三个宾语。复审聚焦它与「制定」的关系。
 
-| 读法 | 初评 | 依据与疑点 |
+| 读法 | 复评 | 依据与疑点 |
 |---|---|---|
-| A 两项并列任务 | 合理 | 国家可以独立引导和促进三方面的发展，后半句也明示了人工智能领域。 |
-| B 制定规划和政策措施的目的 | 非常合理，首选 | 「引导和促进」说明制定规划和政策措施要达到什么目标。to guide and promote 也能表达规划和措施的预期用途。 |
-| C 规划和政策措施的功能 | 非常合理 | 「规划和政策措施」可作「引导和促进」的语义主体。与 B 相容，无须另加 which shall。 |
-| D 通过制定规划和政策措施来引导和促进 | 合理 | 与 B 的手段和目标方向一致，但 by formulating 将引导和促进置于 shall 之下，改变了义务重心。 |
+| A 两项并列任务 | 尚可 | 国家可以独立引导和促进三方面的发展，后半句也明示了人工智能领域。 |
+| B 制定规划和政策措施的目的 | 合理 | 「引导和促进」说明制定规划和政策措施要达到什么目标。to guide and promote 也能表达规划和措施的预期用途。 |
+| C 规划和政策措施的功能 | 非常合理 | 「规划和政策措施」可作「引导和促进」的语义主体。that 指代 plans and policy measures，明确两者的功能。 |
+| D 通过制定规划和政策措施来引导和促进 | 尚可 | 与 B 的手段和目标方向一致，但 by formulating 将引导和促进置于 shall 之下，改变了义务重心。 |
 | E 已产生的效果 | 不太合理 | 制定规划未必已产生促进效果，thereby 容易过度断言。 |
+
+**C 拟译 / Proposed C**
+
+The State shall, in accordance with major development strategies and the needs of artificial intelligence development, formulate relevant plans and policy measures that guide and promote scientific and technological innovation, wider application and industrial development in the field of artificial intelligence.
 
 ## C2-S1-A13-P1
 
