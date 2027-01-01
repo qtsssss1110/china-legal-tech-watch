@@ -57,3 +57,21 @@ The State shall support the establishment of a prevention and control system for
 各谓语可共用主语「国家」。按体系功能理解，目的关系也可从「提升」开始。B 将后五项均归为体系目的，原文没有明示这一层次。定稿采用 B，以体系功能解释其目的。「防治」译作 prevention and control，区别于「治理」governance。
 
 The parallel verbs can all take the State as their subject. We adopted B because the five phrases describe the functions of the system. This reading treats the five phrases beginning with 提升 as purposes of the system. The Chinese leaves that relationship implicit.
+
+## C1-A8-P1
+
+**2026-12-31 · [第八条 / Article 8](2026-12-31/confirmed/C1-A8-P1.md) · 已确认 B / B adopted**
+
+开展人工智能活动应当符合伦理原则，弘扬社会主义核心价值观，铸牢中华民族共同体意识，尊重全人类共同价值，促进人类可持续发展，确保人工智能始终处于人类控制之下。
+
+### A · 行为主体 / Actor
+
+Those engaged in artificial intelligence activities shall observe ethical principles, promote core socialist values, forge a strong sense of community for the Chinese nation, respect the common values of humanity, promote the sustainable development of humanity and ensure that artificial intelligence remains under human control at all times.
+
+### B · 活动 / Activity
+
+Artificial intelligence activities shall be conducted in accordance with ethical principles and in a manner that promotes core socialist values, forges a strong sense of community for the Chinese nation, respects the common values of humanity, promotes the sustainable development of humanity and ensures that artificial intelligence remains under human control at all times.
+
+「尊重」「确保」由行为主体承接较自然，但原文没有明列义务主体。采用 B，以活动为主语，保留原文对活动开展方式的规定。第九条开头相同，可沿用这套句式。
+
+An actor reads naturally with “respect” and “ensure”. We chose B to preserve the focus on how activities are conducted without naming a class of duty holders that the Chinese leaves implicit.
