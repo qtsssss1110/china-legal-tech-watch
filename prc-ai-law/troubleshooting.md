@@ -360,7 +360,7 @@ A 与 C 的区别在于国家是直接培育和开放场景，还是支持该项
 
 ## C2-S1-A16-P1
 
-**2026-12-31 · [第十六条，第 9–10 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=3) · [已确认 B / B adopted](2026-12-31/confirmed/C2-S1-A16-P1.md)**
+**2026-12-31 · [第十六条，第 9–10 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=3) · [已确认 D / D adopted](2026-12-31/confirmed/C2-S1-A16-P1.md)**
 
 国家推动建立与人工智能发展相适应的教育理论和实践体系，将人工智能知识、技能和素养纳入国民基础教育与职业培训体系，支持人工智能技能培训，完善人才评价标准，推动人才结构转型升级，激发人才创新活力。
 
@@ -372,11 +372,11 @@ The State shall advance the establishment of a system of educational theory and 
 
 The State shall advance the establishment of a system of educational theory and practice that meets the needs of artificial intelligence development to incorporate knowledge, skills and literacy in artificial intelligence into the national system of basic education and vocational training, to support training in artificial intelligence skills, to improve talent evaluation standards, to advance the transformation and upgrading of the talent structure, and to unleash the innovative vitality of talent.
 
-各谓语可以共用「国家」作主语。按审译选择，从「将……纳入」起的五项说明建立教育理论和实践体系的目的，参照第七条。旧稿另起一句以 this system 回指体系，现将五项目的直接接在措施之后。纳入对象为知识、技能和素养，接纳它们的是国民基础教育与职业培训体系。原文未直接标明目的关系。
+各谓语可以共用「国家」作主语。按此前 B 版解读，从「将……纳入」起的五项说明建立教育理论和实践体系的目的，参照第七条。旧稿另起一句以 this system 回指体系，B 修订稿将五项目的直接接在措施之后。纳入对象为知识、技能和素养，接纳它们的是国民基础教育与职业培训体系。原文未直接标明目的关系。
 
 Reading B makes the policy rationale explicit. The first system supplies the frame for the five aims. The second is the destination named in the first aim.
 
-### 第十六条逻辑关系复审 · D 为首选解读，译文待确认，正文暂留 B
+### 第十六条逻辑关系复审 · 已确认 D，采用两句
 
 按「推动建立、纳入、支持、完善、推动、激发」分为六项。第一项「推动」直接支配「建立」，不足以单凭句法认定后五项都受它支配。
 
@@ -393,11 +393,13 @@ Reading B makes the policy rationale explicit. The first system supplies the fra
 
 The State shall advance the establishment of a system of educational theory and practice that meets the needs of artificial intelligence development, incorporate knowledge, skills and literacy in artificial intelligence into the national system of basic education and vocational training, support training in artificial intelligence skills, and improve talent evaluation standards, to advance the transformation and upgrading of the talent structure and to unleash the innovative vitality of talent.
 
-**D 拟译 · 待确认**
+**D 定稿 / Adopted**
 
 The State shall advance the establishment of a system of educational theory and practice that meets the needs of artificial intelligence development. In doing so, it shall incorporate knowledge, skills and literacy in artificial intelligence into the national system of basic education and vocational training, support training in artificial intelligence skills, and improve talent evaluation standards, to advance the transformation and upgrading of the talent structure and to unleash the innovative vitality of talent.
 
 In doing so 回指①，将②至④置于推动建立体系的过程中，未将它们写成穷尽列举。与 C 相比，第二句重复 shall，明确由国家实施这三项行动，⑤⑥也更直接地接在这三项之后。C 保留较宽的解释空间。
+
+[全国人大常委会关于加强中央预算审查监督的决定第一项](https://wb.flk.npc.gov.cn/flfg/PDF/739999b16fbb4e86b8f03ef9825beb63.pdf#page=1)的[全国人大英译](https://en.npc.gov.cn.cdurl.cn/2021-04/29/c_1020384.htm)以 In doing so 回指前句的审查监管任务，再说明履行要求。该例支持跨句回指，不能单独证明本条的分组。
 
 ## C2-S1-A17-P1
 
@@ -424,3 +426,19 @@ The State shall support the establishment of a financial services system that me
 原稿用 with a view to。曾与第十六条一样另起一句列明目的。现统一后置，用 to harness … and to attract …。「发挥」和「吸引」一起说明支持构建金融服务体系的目的。这是审译选择，中文没有明示目的关系。
 
 Both harnessing the capital market and attracting investment explain why the State supports establishing the financial services system.
+
+
+### 第十七条逻辑关系复审 · 初评待确认，现行 C 不变
+
+| 读法 | 初评 | 依据与疑点 |
+|---|---|---|
+| A 三项并列 | 合理 | 三项均可承接国家，后两项的融资领域由首项提供。 |
+| B ①独立，②以③为目的 | 合理 | 资本市场能吸引社会资本参与，难以断定只有②指向③。 |
+| C ①以②③为目的 | 合理 | 体系可为二者提供条件，但发挥资本市场作用也可以是构建体系的具体办法。 |
+| D 通过②③支持构建① | 非常合理，初评首选 | 利用资本市场和吸引社会资本可具体说明如何支持构建金融服务体系。by 明示手段关系，较原文更确定。 |
+| E ①②共同指向③ | 尚可 | 吸引社会资本可为共同目标，但①已强调全生命周期融资需求。 |
+| F ①总领②③ | 非常合理 | ②③可说明支持构建体系涉及哪些工作，不必断定它们是具体手段。A 的并列句法也能容纳这一理解。 |
+
+**D 对照稿**
+
+The State shall support the establishment of a financial services system that meets the financing needs of artificial intelligence throughout its life cycle by harnessing the multilevel capital market and by attracting non-governmental investment in an orderly manner.
