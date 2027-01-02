@@ -90,6 +90,9 @@
 | 17 | 多层次资本市场 | multilevel capital market | 十九大报告金融体制改革段 | [双语报告](https://wsb.wuhu.gov.cn/ztzl/fyyd/7836086.html) |
 | 17 | 社会资本 | non-governmental capital | 本条将资本参与合译为 non-governmental investment。 同一决定的投资语境。social capital 亦见地方报道 | [国务院决定](https://fgw.gz.gov.cn/ztzl/gzsfzggwzdlyxxgkzl/content/post_2339963.html) · [发改委英译](https://en.ndrc.gov.cn/policies/202105/t20210527_1281397.html) · [上海英文报道](https://english.shanghai.gov.cn/en-BusinessEnvironmentJiading/20260903/1268f600721447e9b19917904e4050cc.html) |
 | 17 | 全生命周期融资需求 | financing needs … throughout its life cycle | 参照科技企业融资用例，保留第七条 life cycle | [商务部网站](https://chinaipr.mofcom.gov.cn/article/regionalnews/202512/1994373.html) |
-| 18 | 产业布局 | industrial layout | 待审，双语规划第四节标题 | [上海市规划资源局](https://ghzyj.sh.gov.cn/cmsres/ce/ce01f751faa54f11be77971741ec13ea/4729eef8dd5d366f453d294613a01a53.pdf#page=23) |
-| 18 | 产学研协同 | collaboration among industry, academia and research institutions | 待审，报道用 industry-academia-research collaborations | [感知上海](https://touch.shio.gov.cn/jsp/zfxw_detail.jsp?id=20261215175343630) |
-| 18 | 软硬件协同、开闭源协同 | coordination between hardware and software / coordination between open-source and closed-source technologies | 待审，同领域报道涉及适配与开源生态共建，未核实同句对译 | [海淀区政府](https://en.bjhd.gov.cn/home/focus/202612/t20261230_4842339.shtml) |
+| 18 | 产业布局 | industrial layout | 双语规划第四节标题 | [上海市规划资源局](https://ghzyj.sh.gov.cn/cmsres/ce/ce01f751faa54f11be77971741ec13ea/4729eef8dd5d366f453d294613a01a53.pdf#page=23) |
+| 18 | 产学研协同 | coordination among industry, academia and research institutions | 四项协同统一用 coordination，报道用 industry-academia-research collaborations | [感知上海](https://touch.shio.gov.cn/jsp/zfxw_detail.jsp?id=20261215175343630) |
+| 18 | 软硬件协同、开闭源协同 | coordination between hardware and software / coordination between open-source and closed-source technologies | 项目译法，同领域报道涉及适配与开源生态共建，未核实同句对译 | [海淀区政府](https://en.bjhd.gov.cn/home/focus/202612/t20261230_4842339.shtml) |
+| 18 | 各类资源要素贯通 | integration of resources of all kinds | 本条将资源要素合译 | [项目审译](troubleshooting.md#c2-s1-a18-p1) |
+| 18 | 推进 | foster | 限推进协同，区别于推动 advance | [项目审译](troubleshooting.md#c2-s1-a18-p1) |
+| 18 | 优势互补、协同并进 | complementary strengths and coordinated progress | 前半有先例，后半为项目译法 | [中国政府网](https://english.www.gov.cn/news/202606/15/content_WS6a300598c6d00ca5f9a0b98f.html) |
