@@ -142,3 +142,5 @@
 | 21 第2款 | 经济统计体系 | system of economic statistics | 项目译法 | [定稿](2026-12-31/confirmed/C2-S2-A21.md#c2-s2-a21-p2) |
 | 21 第2款 | 技术开发 | technology development | 跨语境参照 | [民法典第851条所在节标题](https://en.npc.gov.cn.cdurl.cn/pdf/civilcodeofthepeoplesrepublicofchina.pdf#page=153) · [定稿](2026-12-31/confirmed/C2-S2-A21.md#c2-s2-a21-p2) |
 | 21 第2款 | 产业发展 | industrial development | 沿用第十一条 | [定稿](2026-12-31/confirmed/C2-S2-A21.md#c2-s2-a21-p2) |
+| 22 | 行业领域模型 | industry- and domain-specific models | 待审，完整搭配为技术用例，中文参照「特定行业、领域垂类模型」 | [AWS Labs](https://awslabs.github.io/accelerated-compute-tutorials/en/domain-intelligence/) · [苏州市条例第十二条](https://www.suzhou.gov.cn/szsrmzf/gbdfxfg/202612/22dbc0bc54ab43d5b606b51972297594.shtml) |
+| 22 | 支持人工智能产品和服务培育 | support efforts to foster artificial intelligence products and services | 待审。先例「培育、发展……产品」用 fosters and develops，整个短语为项目拟译 | [数据安全法第十六条](https://www.cac.gov.cn/2021-06/11/c_1624994566919140.htm) · [全国人大英译](https://en.npc.gov.cn.cdurl.cn/2021-06/10/c_689311.htm) |
