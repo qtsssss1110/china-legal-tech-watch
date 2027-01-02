@@ -448,3 +448,21 @@ The State shall support the establishment of a financial services system that me
 The State shall support the establishment of a financial services system that meets the financing needs of artificial intelligence throughout its life cycle, harnessing the multilevel capital market and attracting non-governmental investment in an orderly manner.
 
 harnessing 和 attracting 共同回指国家支持构建体系的行动。两项既可理解为具体手段（D），也可理解为对总体任务的展开（F）。by 会明示手段，原译 to 明示目的。此处采用补充性现在分词，保留两种理解，不增加 In doing so。分词的预期主语为 The State，未另设两个独立的 shall。
+
+## C2-S1-A18-P1
+
+**2026-12-31 · [第十八条，第 10 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=4) · 已选 E，英文待确认**
+
+国家推动各类资源要素贯通，推进人工智能软硬件协同、开闭源协同、产学研协同和区域发展协同，推动形成优势互补、协同并进的人工智能产业布局。
+
+A 将三项并列。B 将前两项并列作为第三项的手段。C 将四种协同理解为贯通的具体内容，共同指向产业布局。D 将协同与产业布局视为并列目的。复审首选 E，资源贯通促进四种协同，继而借助协同推动形成相应产业布局。「协同并进」与前四次「协同」呼应。两层目的都是审译判断。
+
+**B 对照稿**
+
+The State shall advance the integration of resources of all kinds and foster coordination between artificial intelligence hardware and software, coordination between open-source and closed-source technologies, coordination among industry, academia and research institutions, and coordination in regional development, to advance the formation of an industrial layout for artificial intelligence characterised by complementary strengths and coordinated progress.
+
+**E 拟译**
+
+The State shall advance the integration of resources of all kinds to foster coordination between artificial intelligence hardware and software, coordination between open-source and closed-source technologies, coordination among industry, academia and research institutions, and coordination in regional development, so as to advance the formation of an industrial layout for artificial intelligence characterised by complementary strengths and coordinated progress.
+
+参照第七条用 to …, so as to …。原文为「开闭源协同」，旧术语表曾漏「闭」。technologies 是补出的上位词，未限于模型。
