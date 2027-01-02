@@ -6,7 +6,7 @@
 
 - 仓库 [china-legal-tech-watch](https://github.com/qtsssss1110/china-legal-tech-watch/tree/edition/prc-ai-law/prc-ai-law)，工作分支 `edition/prc-ai-law`，项目目录 `prc-ai-law/`。所有读取和写入显式指定分支。当前只做逐条审译。不自动合并 main、上线、生成 Word 或发布新版本。
 - 当前底本为 [2026-12-31 一审征求意见稿 PDF](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf)，六章八十一条。[发布背景及草案说明](https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/)。PDF 由 NPC Observer 转载，印刷第 7 页对应 PDF 第 1 页。先查全国人大同版原件，遇差异先查清版次。不得混入学者建议稿、立法说明、报道或他人译本。
-- **当前检查点**　第一至十九条已确认。[第十九条](2026-12-31/confirmed/C2-S1-A19-P1.md)之后是第二章第一节第二十条，待审。恢复工作时查 [confirmed](2026-12-31/confirmed/) 的实际文件、最近对话和未决事项。按条号核对连续性，不按文件名排序推算。每次推进后刷新检查点。遇到对话中已批准但未提交的内容，先补齐并核验。
+- **当前检查点**　第一至二十条已确认。[第二十条](2026-12-31/confirmed/C2-S1-A20-P1.md)之后是第二章第二节第二十一条，待审。恢复工作时查 [confirmed](2026-12-31/confirmed/) 的实际文件、最近对话和未决事项。按条号核对连续性，不按文件名排序推算。每次推进后刷新检查点。遇到对话中已批准但未提交的内容，先补齐并核验。
 - 第一章早期 README 和 chapter-1.json 是工作底稿，可能保留旧措辞。仅以同版 confirmed 文件作为已核验英文的依据。若刚确认了不同文本，保留修改范围并以最新批准稿更新。不因旧稿、审译案例或记忆中出现过某个版本而覆盖定稿。
 
 ## 每轮审译的顺序
