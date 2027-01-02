@@ -101,8 +101,8 @@
 | 19 | 制定标准、参与国际标准制定 | development of standards / participate in the development of international standards | 标准化专业用语 | [标准化法第3、8条](https://www.sac.gov.cn/Law/art/2018/art_5c7c04aba2904d859d0fddce72257f6c.html) |
 | 19 | 社会团体 | social organisations | 采用英式拼写 | [标准化法第8条](https://www.sac.gov.cn/Law/art/2018/art_5c7c04aba2904d859d0fddce72257f6c.html) |
 | 19 | 应用实施 | application and implementation | 标准的应用与实施 | [项目审译](troubleshooting.md#c2-s1-a19-p1) |
-| 20 | 引导……合理布局 | guide the rational layout of … | 待审，先例对象为产业和经济 | [中国政府网](https://english.www.gov.cn/news/202312/02/content_WS656a6d05c6d0868f4e8e1cfe.html) |
-| 20 | 产业链供应链 | industrial and supply chains | 待审 | [中国政府网](https://english.www.gov.cn/policies/latestreleases/202604/07/content_WS69d5038cc6d00ca5f9a0a460.html) |
-| 20 | 开拓多元化供应渠道 | develop a diverse range of supply channels | 待审，项目拟译。相近先例为拓宽 / broaden diversified supply channels | [工信部](https://wap.miit.gov.cn/xwfb/bldhd/art/2026/art_9e461fb26c75403f822cef394e0ad2d1.html) · [国新办](https://english.scio.gov.cn/pressroom/2026-05/26/content_118514702_6.html) |
-| 20 | 风险监测、预警和应急处置 | risk monitoring, early warning and emergency response | 待审，物流报道用例 | [科技日报英文版](https://ie.china-embassy.gov.cn/zagx/kjjl/202603/P020260316803253360556.pdf#page=2) |
-| 20 | 韧性和安全可控水平 | resilience, security and controllability | 待审，产业链供应链语境，按原文重排 | [工信部转载评论](https://wap.miit.gov.cn/xwfb/mtbd/wzbd/art/2025/art_196ddad73e064fb3a7e91b539b7a2d77.html) · [数字中国建设峰会](https://www.digitalchina.gov.cn/2025/english/digitalnews/202506/t20250604_5028364.htm) |
+| 20 | 引导……合理布局 | guide the rational layout of … | 先例对象为产业和经济 | [中国政府网](https://english.www.gov.cn/news/202312/02/content_WS656a6d05c6d0868f4e8e1cfe.html) |
+| 20 | 产业链供应链 | industrial and supply chains | 产业链供应链安全 | [中国政府网](https://english.www.gov.cn/policies/latestreleases/202604/07/content_WS69d5038cc6d00ca5f9a0a460.html) |
+| 20 | 开拓多元化供应渠道 | develop a diverse range of supply channels | 项目译法。相近先例为拓宽 / broaden diversified supply channels | [工信部](https://wap.miit.gov.cn/xwfb/bldhd/art/2026/art_9e461fb26c75403f822cef394e0ad2d1.html) · [国新办](https://english.scio.gov.cn/pressroom/2026-05/26/content_118514702_6.html) |
+| 20 | 风险监测、预警和应急处置 | risk monitoring, early warning and emergency response | 物流报道用例 | [科技日报英文版](https://ie.china-embassy.gov.cn/zagx/kjjl/202603/P020260316803253360556.pdf#page=2) |
+| 20 | 韧性和安全可控水平 | resilience, security and controllability | 产业链供应链语境，按原文重排 | [工信部转载评论](https://wap.miit.gov.cn/xwfb/mtbd/wzbd/art/2025/art_196ddad73e064fb3a7e91b539b7a2d77.html) · [数字中国建设峰会](https://www.digitalchina.gov.cn/2025/english/digitalnews/202506/t20250604_5028364.htm) |
