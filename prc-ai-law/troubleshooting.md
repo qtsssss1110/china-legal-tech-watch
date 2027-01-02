@@ -403,7 +403,7 @@ In doing so 回指①，将②至④置于推动建立体系的过程中，未�
 
 ## C2-S1-A17-P1
 
-**2026-12-31 · [第十七条](2026-12-31/confirmed/C2-S1-A17-P1.md) · 已确认 C / C adopted**
+**2026-12-31 · [第十七条](2026-12-31/confirmed/C2-S1-A17-P1.md) · 已确认现在分词译法 / Participial wording adopted**
 
 国家支持构建适应人工智能全生命周期融资需求的金融服务体系，发挥多层次资本市场作用，吸引社会资本有序参与。
 
@@ -423,12 +423,12 @@ The final phrase may describe a third action or explain why the State makes use 
 
 The State shall support the establishment of a financial services system that meets the financing needs of artificial intelligence throughout its life cycle to harness the multilevel capital market and to attract non-governmental investment in an orderly manner.
 
-原稿用 with a view to。曾与第十六条一样另起一句列明目的。现统一后置，用 to harness … and to attract …。「发挥」和「吸引」一起说明支持构建金融服务体系的目的。这是审译选择，中文没有明示目的关系。
+原稿用 with a view to。曾与第十六条一样另起一句列明目的。旧版 C 改为后置，用 to harness … and to attract …。「发挥」和「吸引」一起说明支持构建金融服务体系的目的。这是审译选择，中文没有明示目的关系。
 
 Both harnessing the capital market and attracting investment explain why the State supports establishing the financial services system.
 
 
-### 第十七条逻辑关系复审 · 初评待确认，现行 C 不变
+### 第十七条逻辑关系复审 · 已确认用现在分词，兼容 D 和 F
 
 | 读法 | 初评 | 依据与疑点 |
 |---|---|---|
@@ -442,3 +442,9 @@ Both harnessing the capital market and attracting investment explain why the Sta
 **D 对照稿**
 
 The State shall support the establishment of a financial services system that meets the financing needs of artificial intelligence throughout its life cycle by harnessing the multilevel capital market and by attracting non-governmental investment in an orderly manner.
+
+### 定稿 / Adopted wording
+
+The State shall support the establishment of a financial services system that meets the financing needs of artificial intelligence throughout its life cycle, harnessing the multilevel capital market and attracting non-governmental investment in an orderly manner.
+
+harnessing 和 attracting 共同回指国家支持构建体系的行动。两项既可理解为具体手段（D），也可理解为对总体任务的展开（F）。by 会明示手段，原译 to 明示目的。此处采用补充性现在分词，保留两种理解，不增加 In doing so。分词的预期主语为 The State，未另设两个独立的 shall。
