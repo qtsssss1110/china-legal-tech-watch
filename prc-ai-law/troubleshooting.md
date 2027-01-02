@@ -510,3 +510,13 @@ The State shall support the development of new business formats and new business
 **用词复核 · 已确认** 第一款的支持面向创新创业活动，第二款的支撑说明统计体系对技术开发和产业发展的基础作用。[汕头市政府双语稿](https://english.shantou.gov.cn/english/investment/information/content/post_2518265.html)将「提供支撑」译为 provide support for。[驻新西兰使馆双语讲话](https://nz.china-embassy.gov.cn/chn/zxgx/202602/t20260221_11861619.htm)使用 provided underpinning for。[中国政府网报道](https://english.www.gov.cn/news/202609/30/content_WS6abcbd42c6d00ca5f9a0d8a4.html)标题用 to underpin，正文用 to better support。第二款用 to underpin 体现基础作用，保留 to support 作为较宽的备选。未查到要求区分两词的立法译例。
 
 The State shall establish and improve a system of economic statistics that meets the needs of artificial intelligence development to underpin technology development and industrial development.
+
+## C2-S2-A22-P1
+
+**[第二十二条，第 11 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=5) · 已选 A，措辞待确认**
+
+国家鼓励基础模型、行业领域模型、智能体、新一代智能终端等协同发展，支持人工智能产品和服务培育，推动词元生产、流通、消费，满足多样化应用需求。
+
+A 让 encourage、support、advance、meet 共用 shall。原拟 B 用 to meet 表明前三项的共同目的。C 仅将目的归于词元环节，D 以首项统摄余项，E 将后两项解作前两项的目的，均未采用。
+
+The State shall encourage the coordinated development of foundation models, industry- and domain-specific models, artificial intelligence agents, next-generation smart terminals and the like, support efforts to foster artificial intelligence products and services, advance the production, circulation and consumption of tokens, and meet diverse application needs.
