@@ -347,13 +347,13 @@ The State shall support the improvement of rules governing the opening up, alloc
 
 旧稿将目的前置以避免就近修饰。现将 to cultivate and open up 后置，仍指国家支持完善规则这一整体行动的目的。opening up 与 open up 对应原文两处「开放」，定稿沿用第六条 application scenarios。
 
-### 第十五条逻辑关系复审 · 初评待确认，现行 B 不变
+### 第十五条逻辑关系复审 · 已确认保留 B
 
 | 读法 | 初评 | 依据与疑点 |
 |---|---|---|
 | A 国家支持完善规则，并直接培育和开放应用场景 | 合理 | 两组动词均可承接国家。如此读，「支持」只支配「完善」。 |
 | B 支持完善规则，目的是培育和开放应用场景 | 非常合理，首选 | 两处「开放」联系了资源管理与场景应用。规则可为培育、开放场景提供条件。 |
-| C 国家支持两类行动 | 尚可 | 「支持」也可能兼管「培育和开放」，但原文未重复「支持」或以「和」连接两组行动。 |
+| C 国家支持两类行动 | 合理 | 「完善规则」和「培育和开放应用场景」都可以是国家支持的活动，第二组可承前省略「支持」。 |
 | D 后半句说明规则的功能 | 合理 | 规则可以促进开放，但「培育」更像行动者追求的目标。现译 to 兼容预期用途。 |
 
 A 与 C 的区别在于国家是直接培育和开放场景，还是支持该项工作。B 不单独规定由谁实施后项。
@@ -375,6 +375,23 @@ The State shall advance the establishment of a system of educational theory and 
 各谓语可以共用「国家」作主语。按审译选择，从「将……纳入」起的五项说明建立教育理论和实践体系的目的，参照第七条。旧稿另起一句以 this system 回指体系，现将五项目的直接接在措施之后。纳入对象为知识、技能和素养，接纳它们的是国民基础教育与职业培训体系。原文未直接标明目的关系。
 
 Reading B makes the policy rationale explicit. The first system supplies the frame for the five aims. The second is the destination named in the first aim.
+
+### 第十六条逻辑关系复审 · 初评待确认，正文保留 B
+
+按「推动建立、纳入、支持、完善、推动、激发」分为六项。第一项「推动」直接支配「建立」，不足以单凭句法认定后五项都受它支配。
+
+| 读法 | 初评 | 依据与疑点 |
+|---|---|---|
+| A 六项并列 | 合理 | 国家可以分别实施各项。末两项也像前述行动追求的目标。 |
+| B ①指向②至⑥五项目的 | 合理 | 体系可以支持后续行动，但完善人才评价标准也可独立于教育体系。 |
+| C ①至④共同指向⑤⑥ | 非常合理，初评首选 | 前四项分别涉及建制、教育内容、培训和标准。末两项转向人才结构和创新活力。 |
+| D ①总领②至④，共同指向⑤⑥ | 合理 | ②③可具体说明教育实践，④的评价对象可能超出教育培训范围。 |
+| E ①②③与④⑤⑥分组 | 合理 | 「人工智能」与「人才」各连续出现三次。可保留两组主题联系，未必存在两组目的关系。 |
+| F ①至⑤共同指向⑥ | 尚可 | 激发创新活力可概括全条，但推动人才结构转型升级本身也像一项目标。 |
+
+**C 对照稿**
+
+The State shall advance the establishment of a system of educational theory and practice that meets the needs of artificial intelligence development, incorporate knowledge, skills and literacy in artificial intelligence into the national system of basic education and vocational training, support training in artificial intelligence skills, and improve talent evaluation standards, to advance the transformation and upgrading of the talent structure and to unleash the innovative vitality of talent.
 
 ## C2-S1-A17-P1
 
