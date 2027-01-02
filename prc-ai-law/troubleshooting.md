@@ -451,7 +451,7 @@ harnessing 和 attracting 共同回指国家支持构建体系的行动。两项
 
 ## C2-S1-A18-P1
 
-**2026-12-31 · [第十八条，第 10 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=4) · 已选 E，英文待确认**
+**2026-12-31 · [第十八条，第 10 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=4) · [已确认 E](2026-12-31/confirmed/C2-S1-A18-P1.md)**
 
 国家推动各类资源要素贯通，推进人工智能软硬件协同、开闭源协同、产学研协同和区域发展协同，推动形成优势互补、协同并进的人工智能产业布局。
 
@@ -461,8 +461,16 @@ A 将三项并列。B 将前两项并列作为第三项的手段。C 将四种�
 
 The State shall advance the integration of resources of all kinds and foster coordination between artificial intelligence hardware and software, coordination between open-source and closed-source technologies, coordination among industry, academia and research institutions, and coordination in regional development, to advance the formation of an industrial layout for artificial intelligence characterised by complementary strengths and coordinated progress.
 
-**E 拟译**
+**E 定稿**
 
 The State shall advance the integration of resources of all kinds to foster coordination between artificial intelligence hardware and software, coordination between open-source and closed-source technologies, coordination among industry, academia and research institutions, and coordination in regional development, so as to advance the formation of an industrial layout for artificial intelligence characterised by complementary strengths and coordinated progress.
 
 参照第七条用 to …, so as to …。原文为「开闭源协同」，旧术语表曾漏「闭」。technologies 是补出的上位词，未限于模型。
+
+## C2-S1-A19-P1
+
+**2026-12-31 · [第十九条，第 10 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=4) · 待审**
+
+国家统筹建立人工智能标准体系，组织制定并推动标准应用实施，支持企业、社会团体和教育、科研机构等积极参与国际标准制定。
+
+A 三项并列。第二项中「标准」为「制定」和「应用实施」共用。末项由国家支持其他主体参与国际标准制定。B 可将第二项理解为第一项的具体化。C 若将末两项都视为建立体系的手段，则会弱化国际参与的独立性。初评采用 A 的句法，保留 B 的语义联系。
