@@ -2,6 +2,7 @@
 
 | 条 | 中文 | English | 语境与简注 | 出处 |
 |---|---|---|---|---|
+| 全文 | 编、章、节、条、款、项、目 | book (part), chapter, section, article, paragraph, subparagraph, item | 法律结构层级 | [《立法法》第六十五条](https://en.npc.gov.cn.cdurl.cn/2023-03/13/c_938674.htm) |
 | 1–9 | 人工智能 | artificial intelligence | 一审稿，含第四条定义 | [草案第 7–8 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf) |
 | 1 | 制定本法 | This Law is enacted | 立法目的 | [数据安全法第1、2条](https://en.spp.gov.cn/2021-06/10/c_948426.htm) |
 | 1 | 以人为本 | people-centred | 报道用 people-centered | [司法部转载新华社英文稿，2026-12-30](https://en.moj.gov.cn/2026-12/30/c_1241443.htm) |
@@ -91,4 +92,4 @@
 | 17 | 全生命周期融资需求 | financing needs … throughout its life cycle | 参照科技企业融资用例，保留第七条 life cycle | [商务部网站](https://chinaipr.mofcom.gov.cn/article/regionalnews/202512/1994373.html) |
 | 18 | 产业布局 | industrial layout | 待审，双语规划第四节标题 | [上海市规划资源局](https://ghzyj.sh.gov.cn/cmsres/ce/ce01f751faa54f11be77971741ec13ea/4729eef8dd5d366f453d294613a01a53.pdf#page=23) |
 | 18 | 产学研协同 | collaboration among industry, academia and research institutions | 待审，报道用 industry-academia-research collaborations | [感知上海](https://touch.shio.gov.cn/jsp/zfxw_detail.jsp?id=20261215175343630) |
-| 18 | 软硬件协同、开源协同 | coordination between hardware and software / open-source collaboration | 待审，同领域报道涉及适配与开源生态共建，未核实同句对译 | [海淀区政府](https://en.bjhd.gov.cn/home/focus/202612/t20261230_4842339.shtml) |
+| 18 | 软硬件协同、开闭源协同 | coordination between hardware and software / coordination between open-source and closed-source technologies | 待审，同领域报道涉及适配与开源生态共建，未核实同句对译 | [海淀区政府](https://en.bjhd.gov.cn/home/focus/202612/t20261230_4842339.shtml) |
