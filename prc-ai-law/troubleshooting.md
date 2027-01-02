@@ -376,22 +376,28 @@ The State shall advance the establishment of a system of educational theory and 
 
 Reading B makes the policy rationale explicit. The first system supplies the frame for the five aims. The second is the destination named in the first aim.
 
-### 第十六条逻辑关系复审 · 初评待确认，正文保留 B
+### 第十六条逻辑关系复审 · D 为首选解读，译文待确认，正文暂留 B
 
 按「推动建立、纳入、支持、完善、推动、激发」分为六项。第一项「推动」直接支配「建立」，不足以单凭句法认定后五项都受它支配。
 
-| 读法 | 初评 | 依据与疑点 |
+| 读法 | 复评 | 依据与疑点 |
 |---|---|---|
 | A 六项并列 | 合理 | 国家可以分别实施各项。末两项也像前述行动追求的目标。 |
 | B ①指向②至⑥五项目的 | 合理 | 体系可以支持后续行动，但完善人才评价标准也可独立于教育体系。 |
-| C ①至④共同指向⑤⑥ | 非常合理，初评首选 | 前四项分别涉及建制、教育内容、培训和标准。末两项转向人才结构和创新活力。 |
-| D ①总领②至④，共同指向⑤⑥ | 合理 | ②③可具体说明教育实践，④的评价对象可能超出教育培训范围。 |
+| C ①至④共同指向⑤⑥ | 非常合理 | 前四项分别涉及建制、教育内容、培训和标准。末两项转向人才结构和创新活力。 |
+| D ①总领②至④，共同指向⑤⑥ | 非常合理，首选 | ②③说明教育和培训如何落实，④可说明如何评价人才。评价标准可与教育实践相连，适用范围仍可能更广。 |
 | E ①②③与④⑤⑥分组 | 合理 | 「人工智能」与「人才」各连续出现三次。可保留两组主题联系，未必存在两组目的关系。 |
 | F ①至⑤共同指向⑥ | 尚可 | 激发创新活力可概括全条，但推动人才结构转型升级本身也像一项目标。 |
 
 **C 对照稿**
 
 The State shall advance the establishment of a system of educational theory and practice that meets the needs of artificial intelligence development, incorporate knowledge, skills and literacy in artificial intelligence into the national system of basic education and vocational training, support training in artificial intelligence skills, and improve talent evaluation standards, to advance the transformation and upgrading of the talent structure and to unleash the innovative vitality of talent.
+
+**D 拟译 · 待确认**
+
+The State shall advance the establishment of a system of educational theory and practice that meets the needs of artificial intelligence development. In doing so, it shall incorporate knowledge, skills and literacy in artificial intelligence into the national system of basic education and vocational training, support training in artificial intelligence skills, and improve talent evaluation standards, to advance the transformation and upgrading of the talent structure and to unleash the innovative vitality of talent.
+
+In doing so 回指①，将②至④置于推动建立体系的过程中，未将它们写成穷尽列举。与 C 相比，第二句重复 shall，明确由国家实施这三项行动，⑤⑥也更直接地接在这三项之后。C 保留较宽的解释空间。
 
 ## C2-S1-A17-P1
 
