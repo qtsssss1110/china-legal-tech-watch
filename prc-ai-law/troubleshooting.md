@@ -479,14 +479,28 @@ The State shall plan and coordinate the establishment of a system of standards f
 
 ## C2-S1-A20-P1
 
-**2026-12-31 · [第二十条，第 10 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=4) · 已确认 B（3＋1），英文待确认**
+**2026-12-31 · [第二十条，第 10 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=4) · [已确认 B（3＋1）](2026-12-31/confirmed/C2-S1-A20-P1.md)**
 
 国家引导人工智能产业链供应链合理布局，鼓励企业开拓多元化供应渠道，加强人工智能产业链供应链风险监测、预警和应急处置，提升韧性和安全可控水平。
 
 A 四项并列，末项单独说明国家任务。B 前三项共同以提升韧性和安全可控水平为目的，已确认。C 仅第三项以末项为目的，难以体现多元化供应渠道对韧性的作用。末项省略的对象按产业链供应链理解。
 
-**B 拟译**
+**B 定稿**
 
 The State shall guide the rational layout of industrial and supply chains for artificial intelligence, encourage enterprises to develop a diverse range of supply channels, and strengthen risk monitoring, early warning and emergency response in industrial and supply chains for artificial intelligence, to enhance their resilience, security and controllability.
 
-[国务院第834号令第四条](https://www.mee.gov.cn/zcwj/gwywj/202604/t20260408_1148459.shtml)同用「开拓多元化供应渠道」「安全可控水平」，未查到该条官方英译。前稿 diversify their supply channels 偏重使渠道多样化，改拟 develop a diverse range of supply channels 以保留「开拓」。供应链语境拟用 security，保留 controllability，不回改第二、七条。末项前逗号沿用第十三条，their 回指产业链供应链。
+[国务院第834号令第四条](https://www.mee.gov.cn/zcwj/gwywj/202604/t20260408_1148459.shtml)同用「开拓多元化供应渠道」「安全可控水平」，未查到该条官方英译。前稿 diversify their supply channels 偏重使渠道多样化，定稿用 develop a diverse range of supply channels 以保留「开拓」。供应链语境采用 security，保留 controllability，不回改第二、七条。末项前逗号沿用第十三条，their 回指产业链供应链。
+
+## C2-S2-A21-P1
+
+**[第二十一条第一款，第 10 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=4) · 待审**
+
+国家支持人工智能新业态、新模式发展，提供全链条创新创业支持，鼓励组织使用人工智能参与内部管理、业务执行和经营决策。
+
+A 三项并列，允许「提供」具体说明「支持」。B 将后两项全部理解为支持新业态、新模式的手段，但内部管理也适用于既有业态。初评倾向 A。拟将「参与」理解为人工智能在组织活动中发挥作用，不限定其为独立决策主体。
+
+## C2-S2-A21-P2
+
+国家建立健全适应人工智能发展的经济统计体系，为技术开发与产业发展提供支撑。
+
+待审。「为……提供支撑」可以说明建立健全体系的目的或体系的功能，拟用 to support 兼容两者。
