@@ -6,7 +6,7 @@
 
 - 仓库 [china-legal-tech-watch](https://github.com/qtsssss1110/china-legal-tech-watch/tree/edition/prc-ai-law/prc-ai-law)，工作分支 `edition/prc-ai-law`，项目目录 `prc-ai-law/`。所有读取和写入显式指定分支。当前只做逐条审译。不自动合并 main、上线、生成 Word 或发布新版本。
 - 当前底本为 [2026-12-31 一审征求意见稿 PDF](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf)，六章八十一条。[发布背景及草案说明](https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/)。PDF 由 NPC Observer 转载，印刷第 7 页对应 PDF 第 1 页。先查全国人大同版原件，遇差异先查清版次。不得混入学者建议稿、立法说明、报道或他人译本。
-- **当前检查点**　第一至十七条已确认，多谓语结构复审已完成。[第十七条](2026-12-31/confirmed/C2-S1-A17-P1.md)之后是第二章第一节第十八条，待审。恢复工作时查 [confirmed](2026-12-31/confirmed/) 的实际文件、最近对话和未决事项。按条号核对连续性，不按文件名排序推算。每次推进后刷新检查点。遇到对话中已批准但未提交的内容，先补齐并核验。
+- **当前检查点**　第一至十七条已确认，多谓语结构复审已完成。[第十七条](2026-12-31/confirmed/C2-S1-A17-P1.md)之后是第二章第一节第十八条，已选 E 递进解读，英文待确认。恢复工作时查 [confirmed](2026-12-31/confirmed/) 的实际文件、最近对话和未决事项。按条号核对连续性，不按文件名排序推算。每次推进后刷新检查点。遇到对话中已批准但未提交的内容，先补齐并核验。
 - 第一章早期 README 和 chapter-1.json 是工作底稿，可能保留旧措辞。仅以同版 confirmed 文件作为已核验英文的依据。若刚确认了不同文本，保留修改范围并以最新批准稿更新。不因旧稿、审译案例或记忆中出现过某个版本而覆盖定稿。
 
 ## 每轮审译的顺序
@@ -21,6 +21,7 @@
 ## 何为忠实、可读的译文
 
 - 中文逐字保留，含重复、标点、并列顺序及「等」。只处理排版断行、页码、OCR 错位等经目视核实的提取问题。不得用中文导读替代原文。不得补写法定名称、条题、序号或定义。
+- 层级名称以[《立法法》第六十五条](https://en.npc.gov.cn.cdurl.cn/2023-03/13/c_938674.htm)英译为依据。标题编号沿用 Chapter II、Section 1、Article 18 的官方排版先例。中文原文编号不变。
 - 保留章、节、条、款、项、目及原有交叉引用。可拆英文长句，但留在原款内。不得为方便阅读增加 (a)、(b) 等编号。英文澄清修饰关系时保留可核查的解释记录。原文有意或可能存在的歧义宜尽量保留。
 - 用专业、可读的法律英语和英式拼写，如 organisation、optimisation、civilisation。先例直接引文保留原拼写。优先中国官方英译习惯。义务通常用 shall，第二条坚持用 shall adhere to。适用范围按第三条用 applies，定义按第四条用 means。不要机械地给每个谓语加 shall。核对禁止、许可、权利、条件及责任主体，遇到新语气先查对应法条。
 - **Same words, same translation. Different words, different translations.** 以完整术语和同一含义为单位。允许时态、单复数、词性及必要搭配变化。保留同一句中相近词的区别。避免为文采随意换同义词。不得机械替换单字。第十二、十三条布局均用 layout，规划用 plan，配置用 allocation。促进用 promote，推动用 advance。第十三条推进也用了 advance，这是该条已批准的搭配，不据此推定两个中文动词处处同义。
