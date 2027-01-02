@@ -513,10 +513,22 @@ The State shall establish and improve a system of economic statistics that meets
 
 ## C2-S2-A22-P1
 
-**[第二十二条，第 11 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=5) · 已选 A，措辞待确认**
+**[第二十二条，第 11 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=5) · [已确认 B（3＋1）](2026-12-31/confirmed/C2-S2-A22-P1.md)**
 
 国家鼓励基础模型、行业领域模型、智能体、新一代智能终端等协同发展，支持人工智能产品和服务培育，推动词元生产、流通、消费，满足多样化应用需求。
 
-A 让 encourage、support、advance、meet 共用 shall。原拟 B 用 to meet 表明前三项的共同目的。C 仅将目的归于词元环节，D 以首项统摄余项，E 将后两项解作前两项的目的，均未采用。
+旧稿 A 让 encourage、support、advance、meet 共用 shall。定稿 B 在共同目的前加逗号，用 to meet 表明前三项的共同目的。C 仅将目的归于词元环节，D 以首项统摄余项，E 将后两项解作前两项的目的，均未采用。
 
 The State shall encourage the coordinated development of foundation models, industry- and domain-specific models, artificial intelligence agents, next-generation smart terminals and the like, support efforts to foster artificial intelligence products and services, advance the production, circulation and consumption of tokens, and meet diverse application needs.
+
+**B 定稿**
+
+The State shall encourage the coordinated development of foundation models, industry- and domain-specific models, artificial intelligence agents, next-generation smart terminals and the like, support efforts to foster artificial intelligence products and services, and advance the production, circulation and consumption of tokens, to meet diverse application needs.
+
+## C2-S2-A23-P1
+
+**[第二十三条，第 11 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=5) · 待审**
+
+国家培育和发展数据生产加工、软硬件适配、中试验证、身份管理、风险测评、安全防护、检验检测、评估认证、科技保险等人工智能专业服务。
+
+「培育和发展」共用宾语「人工智能专业服务」。英语先列服务类别，再用 including 引出非穷尽列举。「软硬件适配」未说明适配方向，暂保留双向理解。「风险测评」与「评估认证」的用词仍待区分。
