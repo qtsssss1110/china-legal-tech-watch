@@ -505,6 +505,8 @@ The State shall support the development of new business formats and new business
 
 国家建立健全适应人工智能发展的经济统计体系，为技术开发与产业发展提供支撑。
 
-待审。「为……提供支撑」可以说明建立健全体系的目的或体系的功能，拟用 to support 兼容两者。「技术开发」参照[民法典第八百五十一条所在节标题](https://en.npc.gov.cn.cdurl.cn/pdf/civilcodeofthepeoplesrepublicofchina.pdf#page=153)拟用 technology development，属跨语境用例。
+已确认。「为……提供支撑」可以说明建立健全体系的目的或体系的功能，采用 to underpin 兼容两者。「技术开发」参照[民法典第八百五十一条所在节标题](https://en.npc.gov.cn.cdurl.cn/pdf/civilcodeofthepeoplesrepublicofchina.pdf#page=153)采用 technology development，属跨语境用例。
 
-**用词复核 · 待确认** 第一款的支持面向创新创业活动，第二款的支撑说明统计体系对技术开发和产业发展的基础作用。[汕头市政府双语稿](https://english.shantou.gov.cn/english/investment/information/content/post_2518265.html)将「提供支撑」译为 provide support for。[驻新西兰使馆双语讲话](https://nz.china-embassy.gov.cn/chn/zxgx/202602/t20260221_11861619.htm)使用 provided underpinning for。[中国政府网报道](https://english.www.gov.cn/news/202609/30/content_WS6abcbd42c6d00ca5f9a0d8a4.html)标题用 to underpin，正文用 to better support。建议第二款用 to underpin 体现基础作用，保留 to support 作为较宽的备选。未查到要求区分两词的立法译例。
+**用词复核 · 已确认** 第一款的支持面向创新创业活动，第二款的支撑说明统计体系对技术开发和产业发展的基础作用。[汕头市政府双语稿](https://english.shantou.gov.cn/english/investment/information/content/post_2518265.html)将「提供支撑」译为 provide support for。[驻新西兰使馆双语讲话](https://nz.china-embassy.gov.cn/chn/zxgx/202602/t20260221_11861619.htm)使用 provided underpinning for。[中国政府网报道](https://english.www.gov.cn/news/202609/30/content_WS6abcbd42c6d00ca5f9a0d8a4.html)标题用 to underpin，正文用 to better support。第二款用 to underpin 体现基础作用，保留 to support 作为较宽的备选。未查到要求区分两词的立法译例。
+
+The State shall establish and improve a system of economic statistics that meets the needs of artificial intelligence development to underpin technology development and industrial development.
