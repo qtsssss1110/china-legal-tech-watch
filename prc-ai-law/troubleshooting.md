@@ -493,14 +493,16 @@ The State shall guide the rational layout of industrial and supply chains for ar
 
 ## C2-S2-A21-P1
 
-**[第二十一条第一款，第 10 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=4) · 待审**
+**[第二十一条第一款，第 10 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=4) · 已确认三项并列，人工智能参与**
 
 国家支持人工智能新业态、新模式发展，提供全链条创新创业支持，鼓励组织使用人工智能参与内部管理、业务执行和经营决策。
 
-A 三项并列，允许「提供」具体说明「支持」。B 将后两项全部理解为支持新业态、新模式的手段，但内部管理也适用于既有业态。初评倾向 A。拟将「参与」理解为人工智能在组织活动中发挥作用，不限定其为独立决策主体。
+A 三项并列，允许「提供」具体说明「支持」。B 将后两项全部理解为支持新业态、新模式的手段，但内部管理也适用于既有业态。确认 A。国家支持、提供、鼓励三项并列。组织使用人工智能，人工智能参与三类活动。采用 involve artificial intelligence in，合译「使用人工智能参与」。原拟 use artificial intelligence to participate in 易读成组织借助人工智能参与。该选择不推定人工智能有独立决策权。
+
+The State shall support the development of new business formats and new business models in artificial intelligence, provide support for innovation and entrepreneurship at all stages, and encourage organisations to involve artificial intelligence in internal management, business operations and business decision-making.
 
 ## C2-S2-A21-P2
 
 国家建立健全适应人工智能发展的经济统计体系，为技术开发与产业发展提供支撑。
 
-待审。「为……提供支撑」可以说明建立健全体系的目的或体系的功能，拟用 to support 兼容两者。
+待审。「为……提供支撑」可以说明建立健全体系的目的或体系的功能，拟用 to support 兼容两者。「技术开发」参照[民法典第八百五十一条所在节标题](https://en.npc.gov.cn.cdurl.cn/pdf/civilcodeofthepeoplesrepublicofchina.pdf#page=153)拟用 technology development，属跨语境用例。
