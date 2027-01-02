@@ -6,7 +6,7 @@
 
 - 仓库 [china-legal-tech-watch](https://github.com/qtsssss1110/china-legal-tech-watch/tree/edition/prc-ai-law/prc-ai-law)，工作分支 `edition/prc-ai-law`，项目目录 `prc-ai-law/`。所有读取和写入显式指定分支。当前只做逐条审译。不自动合并 main、上线、生成 Word 或发布新版本。
 - 当前底本为 [2026-12-31 一审征求意见稿 PDF](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf)，六章八十一条。[发布背景及草案说明](https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/)。PDF 由 NPC Observer 转载，印刷第 7 页对应 PDF 第 1 页。先查全国人大同版原件，遇差异先查清版次。不得混入学者建议稿、立法说明、报道或他人译本。
-- **本文件建立时的检查点**　第一至十七条已确认。[第十七条](2026-12-31/confirmed/C2-S1-A17-P1.md)之后是第二章第一节第十八条，待审。恢复工作时查 [confirmed](2026-12-31/confirmed/) 的实际文件、最近对话和未决事项。按条号核对连续性，不按文件名排序推算。每次推进后刷新检查点。遇到对话中已批准但未提交的内容，先补齐并核验。
+- **当前检查点**　第一至十七条已确认，多谓语结构复审已完成。[第十七条](2026-12-31/confirmed/C2-S1-A17-P1.md)之后是第二章第一节第十八条，待审。恢复工作时查 [confirmed](2026-12-31/confirmed/) 的实际文件、最近对话和未决事项。按条号核对连续性，不按文件名排序推算。每次推进后刷新检查点。遇到对话中已批准但未提交的内容，先补齐并核验。
 - 第一章早期 README 和 chapter-1.json 是工作底稿，可能保留旧措辞。仅以同版 confirmed 文件作为已核验英文的依据。若刚确认了不同文本，保留修改范围并以最新批准稿更新。不因旧稿、审译案例或记忆中出现过某个版本而覆盖定稿。
 
 ## 每轮审译的顺序
@@ -49,7 +49,7 @@
 
 逐条复审无显性连接词的多谓语结构。在 troubleshooting.md 列出候选分组、语义主体、支持理由与疑点，标出首选和对译文的影响。以「非常合理、合理、尚可、不太合理、非常不合理」评价读法与文本的契合程度，允许并列及混合关系，不换算成概率。区分初评与已确认译文，逐条确认后再修改定稿。
 
-国家采取措施以实现目的时，统一用 `The State shall [means] to [end A], to [end B] and to [end C].` 建立机制、构建体系、制定规划和完善规则适用同一规则。措施在前，每项独立目的重复 to。同一目的中共用宾语的并列动词可共用 to，如 to guide and promote、to cultivate and open up。即使目的较多，也不前置、不另起一句写 The purposes of …，不用 with a view to。此规则取代此前按措施类型或句长选句式的做法。多项并列措施共享目的、末项容易被误读为唯一手段时，参照[第十三条](troubleshooting.md#c2-s1-a13-p1)，在第一个目的不定式前加逗号，保留单句。已回溯第七、十、十一、十三、十五、十六、十七条。先确认目的关系及其起点，保留并列职责和第一条的立法目的句式。
+国家采取措施以实现目的时，统一用 `The State shall [means] to [end A], to [end B] and to [end C].` 建立机制、构建体系、制定规划和完善规则适用同一规则。措施在前，每项独立目的重复 to。同一目的中共用宾语的并列动词可共用 to，如 to guide and promote、to cultivate and open up。即使目的较多，也不前置、不另起一句写 The purposes of …，不用 with a view to。此规则取代此前按措施类型或句长选句式的做法。多项并列措施共享目的、末项容易被误读为唯一手段时，参照[第十三条](troubleshooting.md#c2-s1-a13-p1)，在第一个目的不定式前加逗号，保留单句。目的结构见第七、十、十一、十三、十五、十六条。[第十七条](troubleshooting.md#c2-s1-a17-p1)用补充性现在分词 harnessing … and attracting …，兼容手段与总分两种理解。先确认目的关系及其起点，保留并列职责和第一条的立法目的句式。
 
 遇到形式上的读法与文义、目的、政策逻辑不一致，或英文必须在多个合理含义中作选择时，**即使当天解决也写入 troubleshooting.md**。保留版本、ID、原文、完整备选、各自依据、可能影响、最终理由、状态和返回链接。将译者判断与立法事实分开。不得仅凭政策目的消除独立职责。
 
