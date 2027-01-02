@@ -96,3 +96,8 @@
 | 18 | 各类资源要素贯通 | integration of resources of all kinds | 本条将资源要素合译 | [项目审译](troubleshooting.md#c2-s1-a18-p1) |
 | 18 | 推进 | foster | 限推进协同，区别于推动 advance | [项目审译](troubleshooting.md#c2-s1-a18-p1) |
 | 18 | 优势互补、协同并进 | complementary strengths and coordinated progress | 前半有先例，后半为项目译法 | [中国政府网](https://english.www.gov.cn/news/202606/15/content_WS6a300598c6d00ca5f9a0b98f.html) |
+| 19 | 统筹建立 | plan and coordinate the establishment of | 建立标准体系 | [项目审译](troubleshooting.md#c2-s1-a19-p1) |
+| 19 | 人工智能标准体系 | a system of standards for artificial intelligence | 官方报道用 AI standard system | [中国政府网](https://english.www.gov.cn/news/202407/02/content_WS668403b6c6d0868f4e8e8c85.html) |
+| 19 | 制定标准、参与国际标准制定 | development of standards / participate in the development of international standards | 标准化专业用语 | [标准化法第3、8条](https://www.sac.gov.cn/Law/art/2018/art_5c7c04aba2904d859d0fddce72257f6c.html) |
+| 19 | 社会团体 | social organisations | 采用英式拼写 | [标准化法第8条](https://www.sac.gov.cn/Law/art/2018/art_5c7c04aba2904d859d0fddce72257f6c.html) |
+| 19 | 应用实施 | application and implementation | 标准的应用与实施 | [项目审译](troubleshooting.md#c2-s1-a19-p1) |
