@@ -469,8 +469,18 @@ The State shall advance the integration of resources of all kinds to foster coor
 
 ## C2-S1-A19-P1
 
-**2026-12-31 · [第十九条，第 10 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=4) · 待审**
+**2026-12-31 · [第十九条，第 10 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=4) · [已确认 A，三项并列](2026-12-31/confirmed/C2-S1-A19-P1.md)**
 
 国家统筹建立人工智能标准体系，组织制定并推动标准应用实施，支持企业、社会团体和教育、科研机构等积极参与国际标准制定。
 
-A 三项并列。第二项中「标准」为「制定」和「应用实施」共用。末项由国家支持其他主体参与国际标准制定。B 可将第二项理解为第一项的具体化。C 若将末两项都视为建立体系的手段，则会弱化国际参与的独立性。初评采用 A 的句法，保留 B 的语义联系。
+A 三项并列。第二项中「标准」为「制定」和「应用实施」共用。末项由国家支持其他主体参与国际标准制定。B 可将第二项理解为第一项的具体化。C 若将末两项都视为建立体系的手段，则会弱化国际参与的独立性。确认 A，三个谓语组共用 shall，第二组用 their 回指 standards。
+
+The State shall plan and coordinate the establishment of a system of standards for artificial intelligence, organise the development of standards and advance their application and implementation, and support enterprises, social organisations, educational institutions, research institutions and others in actively participating in the development of international standards.
+
+## C2-S1-A20-P1
+
+**2026-12-31 · [第二十条，第 10 页](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf#page=4) · 待审**
+
+国家引导人工智能产业链供应链合理布局，鼓励企业开拓多元化供应渠道，加强人工智能产业链供应链风险监测、预警和应急处置，提升韧性和安全可控水平。
+
+A 四项并列，末项单独说明国家任务。B 前三项共同以提升韧性和安全可控水平为目的，初评首选。C 仅第三项以末项为目的，难以体现多元化供应渠道对韧性的作用。末项省略的对象按产业链供应链理解。
